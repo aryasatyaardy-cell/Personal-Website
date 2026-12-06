@@ -1,0 +1,519 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #E2DAC2;
+  color: #201D1C;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.ColorPalette {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 20px;
+}
+
+.Swatch {
+  width: 120px;
+  height: 120px;
+  border-radius: 8px;
+
+  display: flex;
+  align-items: end;
+  justify-content: center;
+
+  padding-bottom: 10px;
+  box-sizing: border-box;
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.Swatch span {
+  font-family: 'Space Mono', monospace;
+  font-size: 12px;
+  color: white;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 4px;
+  border-radius: 3px;
+}
+
+
+@media (max-width: 600px) {
+
+  /* Body */
+
+  body {
+    font-size: 7vw;
+    padding: 2%;
+
+    font-family: 'Chakra Petch', monospace;
+  }
+
+  /* Header */
+
+  .FakeHeader {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+
+    padding-top: 2vw;
+    padding-bottom: 2vw;
+
+    height: 10vw;
+
+    padding-left: 5vw;
+    padding-right: 5vw;
+
+    /* background-color: red; */
+  }
+
+  .Header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-left: 10vw;
+    margin-right: 10vw;
+
+    width: 95%;
+
+    position: fixed;
+
+    z-index: 100;
+
+    border: 0.5vw solid #EC4624;
+    border-radius: 5vw;
+
+    background-color: #E2DAC2;
+
+    backdrop-filter: blur(5px);
+
+    transition: 0.1s ease-in-out;
+  }
+
+  .Header:hover {
+    scale: 1.05;
+  }
+
+  .Header h1,
+  .Header .HeaderLinks {
+    font-family: 'Chakra Petch', monospace;
+    font-size: .5em;
+  }
+
+  .Header .HeaderLinks {
+    display: flex;
+
+    margin-right: 2vw;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 2vw;
+  }
+
+  .Header .HeaderLinks a {
+    background-color: #EC4624;
+    padding: 0.5vw 1vw;
+    border-radius: 3vw;
+
+    font-weight: bold;
+
+    color: #E2DAC2;
+
+    text-decoration: none;
+  }
+
+  .Header .HeaderLinks button {
+    background-color: #EC4624;
+    padding: 0.5vw 1vw;
+    border-radius: 3vw;
+
+    color: #E2DAC2;
+
+    font-size: .5em;
+
+    border: none;
+    cursor: pointer;
+  }
+
+  .Header .HeaderLinks a:hover {
+    background-color: #E2DAC2;
+    color: #EC4624;
+  }
+
+  .Header h1 {
+    margin-left: 2vw;
+    background-color: #E2DAC2;
+    padding: 0.5vw 1vw;
+    border-radius: 3vw;
+
+    color: #EC4624;
+    font-weight: bold;
+  }
+
+  .Header h1:hover {
+    background-color: #EC4624;
+    color: #E2DAC2;
+  }
+
+  /* Welcome */
+
+  .FakeWelcome {
+    padding-bottom: 3vw;
+
+    padding-top: 8vw;
+  }
+
+  .Welcome {
+    display: flex;
+    flex-wrap: wrap;
+
+    align-items: center;
+    justify-content: center;
+
+    padding-top: 3vw;
+    padding-bottom: 3vw;
+
+    gap: 1vw;
+
+    margin: 0;
+
+    z-index: -1;
+  }
+
+  .Welcome h1,
+  .Welcome h2,
+  .Welcome h3 {
+    height: max-content;
+    width: max-content;
+
+    margin: 0;
+    padding: 0.5vw 1vw;
+    border-radius: 2vw;
+
+    color: #201D1C;
+    background-color: #ffc567;
+    border: 0.4vw #201D1C solid;
+
+    font-size: 1em;
+
+    transition: 0.1s ease-in-out;
+
+    z-index: -1;
+  }
+
+
+  .Welcome h1 {
+    transform: rotate(-1.5deg);
+  }
+
+  .Welcome h2 {
+    transform: rotate(-.5deg);
+  }
+
+  .Welcome h3 {
+    transform: rotate(1deg);
+  }
+
+  .Welcome h1:hover,
+  .Welcome h2:hover,
+  .Welcome h3:hover {
+    background-color: #201D1C;
+    color: #ffc567;
+    transform: scale(1.05);
+    transform: rotate(0deg);
+  }
+
+  /* SubWelcome */
+
+  .SubWelcome {
+    margin: 0;
+
+    border-top: 0.1vw solid #201D1C;
+    border-bottom: 0.1vw solid #201D1C;
+
+    text-align: center;
+
+    --Padding: 5vw;
+    padding-left: var(--Padding);
+    padding-right: var(--Padding);
+    padding-top: 2vw;
+    padding-bottom: 2vw;
+
+    margin-left: var(--Padding);
+    margin-right: var(--Padding);
+    margin-top: 3vw;
+  }
+
+  .SubWelcome h1 {
+    margin: 0;
+    font-size: .5em;
+    font-weight: 400;
+  }
+
+  /* Intro */
+
+  .FakeIntro {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+  }
+
+  .Intro {
+    display: flex;
+    flex-direction: column;
+
+    margin-top: 10vw;
+    margin-bottom: 3vw;
+
+    text-align: center;
+  }
+
+  .Intro h1,
+  .Intro h2 {
+    background-color: #fc7da8;
+    border: 0.4vw solid #201D1C;
+    border-radius: 3vw;
+
+    padding-left: 1.5vw;
+    padding-right: 1.5vw;
+
+    margin-top: 1vw;
+    margin-bottom: 1vw;
+
+    width: max-content;
+  }
+
+  .Intro h1 {
+    font-size: 10vw;
+    transform: rotate(-3deg);
+    z-index: 1;
+    box-shadow: 1vw 1vw 0vw #201D1C;
+
+    align-self: flex-start;
+  }
+
+  .Intro h2 {
+    font-size: 8vw;
+    margin-top: -3vw;
+    transform: rotate(1deg);
+    z-index: 2;
+
+    box-shadow: 1vw 1vw 0vw #201D1C;
+
+    align-self: flex-end;
+  }
+
+  .IntroImage {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+
+    background-color: #f1e5e9;
+    border: 0.4vw solid #201D1C;
+
+    border-radius: 1vw;
+
+    margin-top: 3vw;
+    margin-left: 15vw;
+    margin-right: 15vw;
+
+    padding: 2vw;
+
+    transform: rotate(-2deg) translateX(5vw);
+    transition: 0.2s ease-in-out;
+
+    margin-bottom: 10vw;
+  }
+
+  .IntroImage:hover {
+    transform: rotate(4deg) translateX(-10vw);
+  }
+
+  .IntroImage img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    aspect-ratio: 1/1;
+    overflow: hidden;
+    border-radius: 1vw;
+  }
+
+  .IntroImage h1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 4vw;
+    font-weight: 200;
+
+    margin-left: 3vw;
+
+    height: 10vw;
+  }
+
+  .IntroImage img:hover+.IntroImage {
+    scale: 2vw;
+  }
+
+  /* What is It */
+
+  .FakeSensors {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+    width: fit-content;
+
+    padding-left: 1.5vw;
+    padding-right: 1.5vw;
+  }
+
+  .WhatIsIt {
+    margin: 0;
+  }
+
+  .WhatIsIt h1 {
+    background-color: #02bbff;
+    border: 0.7vw solid #201D1C;
+    border-radius: 3vw;
+    box-shadow: 1vw 1vw 0vw #201D1C;
+
+    width: max-content;
+
+    margin-bottom: 5vw;
+
+    padding-left: 1.5vw;
+    padding-right: 1.5vw;
+
+    font-size: 1.7em;
+  }
+
+  .Sensors {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    width: fit-content;
+  }
+
+  .SensorTemp,
+  .SensorVib,
+  .SensorAir,
+  .SensorSound {
+    background-color: #6fd4ff;
+    border: 0.7vw solid #201D1C;
+    border-radius: 3vw;
+    box-shadow: 1vw 1vw 0vw #201D1C;
+
+    flex-direction: column;
+    flex-direction: center;
+    align-items: center;
+
+    width: fit-content;
+
+    margin-left: 1.5vw;
+    margin-right: 1.5vw;
+
+    margin-top: 1vw;
+    margin-bottom: 5vw;
+
+    padding: 2vw;
+
+    z-index: 10;
+  }
+
+  .SensorTemp h1,
+  .SensorVib h1,
+  .SensorAir h1,
+  .SensorSound h1 {
+    background-color: #E2DAC2;
+    border: .7vw solid #201D1C;
+    border-radius: 3vw;
+
+    padding-left: 1.5vw;
+    padding-right: 1.5vw;
+
+    width: max-content;
+
+    margin: 2vw;
+
+    font-weight: 500;
+    font-size: 10vw;
+
+    font-size: .7em;
+  }
+
+  .SensorTemp img,
+  .SensorVib img,
+  .SensorAir img,
+  .SensorSound img {
+    align-self: center;
+
+    object-fit: cover;
+    aspect-ratio: 1/1;
+    overflow-y: visible;
+    border-radius: 1vw;
+
+    filter: drop-shadow(2vw 2vw #201D1C);
+
+    z-index: 0;
+
+    margin-top: 2vw;
+    margin-bottom: 2vw;
+  }
+
+  .SensorTemp img {
+    width: 100%;
+    height: 52vw;
+  }
+
+  .SensorVib img {
+    width: 100%;
+    height: 40vw;
+
+    margin-bottom: 5vw;
+
+    transform: rotate(90deg);
+  }
+
+  .SensorAir img {
+    width: 100%;
+    height: 32vw;
+  }
+
+  .SensorSound img {
+    width: 100%;
+    height: 60vw;
+  }
+
+  .SensorTemp h2,
+  .SensorVib h2,
+  .SensorAir h2,
+  .SensorSound h2 {
+    background-color: #E2DAC2;
+    border: 0.7vw solid #201D1C;
+    border-radius: 3vw;
+
+    margin: 1vw;
+
+    text-align: left;
+
+    padding: 2vw;
+
+    font-weight: 500;
+    font-size: 5vw;
+
+    font-size: .5em;
+
+    z-index: 2vw;
+  }
+}

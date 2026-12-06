@@ -2,241 +2,137 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Asta's Portofolio</title>
-    <link rel="stylesheet" href="Main.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <title>SpiderWeb</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
-        rel="stylesheet">
+
+  <link rel="stylesheet" media='screen and (max-width: 600px)' href="Phone.css">
+  <link rel="stylesheet" media='screen and (min-width: 601px) and (max-width: 900px)' href="Tablet.css">
+  <link rel="stylesheet" media='screen and (min-width: 901px)' href="Laptop.css">
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Chakra Petch -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+    rel="stylesheet">
+
+  <!-- Russo One -->
+  <link href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap" rel="stylesheet">
 </head>
 
+
+
 <body>
+  <div class="FakeHeader">
     <div class="Header">
-        <div class="left">
-            <h1>My Complete Engineering Portofolio</h1>
-        </div>
+      <h1>SpiderWeb</h1>
 
-        <div class="right">
-            <a href="/about.html">About Me</a>
-            <a href="/index.html">Home</a>
-        </div>
+      <div class="HeaderLinks">
+        <a id="HomeLink" href="">Home</a>
+        <a id="GitLink" href="">GitHub Repo</a>
+      </div>
+
     </div>
 
-    <div class="FillerLol"></div>
+  </div>
 
-    <div class="Main">
-
-        <div class="Text">
-            <h1>I'm Asta</h1>
-            <h2>This is my personal website to showcase my work and skills.</h2>
-        </div>
+  <div class="FakeWelcome">
+    <div class="Welcome">
+      <h1>Welcome</h1>
+      <h2>to</h2>
+      <h3>SpiderWeb</h3>
     </div>
 
-    <div class="CompletedProject">
-        <h1>Completed Projects</h1>
+    <div class="SubWelcome">
+      <h1>This website is built to showcase an arduino based disaster mitigation spider-bot that I design, and this
+        website is also the most well-made website that I made during highschool, so do hangout here a bit hehe :D</h1>
+    </div>
+  </div>
+
+  <div class="FakeIntro">
+    <div class="Intro">
+      <h1>Presenting</h1>
+      <h2>xX_Shadow_Hunter_Xx</h2>
     </div>
 
-    <div class="Project3">
-        <div class="Project3Heading">
-            <h1>Project #001</h1>
-        </div>
-
-        <div class="Project3Body">
-
-            <div class="img">
-                <img src="Assets/Project1.png" alt="Pewter Casting Project">
-            </div>
-
-            <div class="Text">
-                <h1>Pewter Casting Project</h1>
-                <h2>For this project, I created a pewter casting of a necklace.</h2>
-                <h2>I designed the necklace using CAD software
-                    and then created a mold for the casting process. The final product was a beautiful and unique piece
-                    of jewelry that I was proud to create.</h2>
-                <h2>This is my first engineering project where I applied my knowledge of materials and manufacturing
-                    processes with computer aided design process</h2>
-                <div class="MoreButton">
-                    <a href="Project1.html">Learn More</a>
-                </div>
-
-            </div>
-
-        </div>
+    <div class="IntroImage">
+      <img src="Assets/SpiderSwag.svg" alt="SpiderSwag">
+      <h1>Final Version of Him</h1>
     </div>
 
-    <div class="Project2">
-        <div class="Project2Heading">
-            <h1>Project #002</h1>
+    <div class="FakeSensors">
+      <div class="WhatIsIt">
+        <h1>His sensors</h1>
+      </div>
+
+      <div class="Sensors">
+        <div class="SensorTemp">
+          <h1>Temperature and Humidity</h1>
+          <img src="Assets/Sensors/DHT22.svg" alt="INMP441">
+          <h2>This help him acknowladge and diffrentiate between a loud noise and quiet/random noise</h2>
         </div>
 
-        <div class="Project2Body">
-
-            <div class="Text">
-                <h1>Bio-Integrated Composter</h1>
-                <h2><span class="HighlightBold">Grade 8 NEA GCSE Design and Technology</span></h2>
-                <h2>This project is for GCSE Design Tech in Product Design which awarded me with a grade 8</h2>
-                <h2>My first big project which integrate real life problem in composting, by utilising the larvae of
-                    black soldier flies to break down organic waste faster and efficiently</h2>
-                <h2>I design this compost bin around the larvae by elevating the bin from the ground to reduce
-                    temperature shifting, circulated air, and an easy opening for customer</h2>
-
-                <div class="MoreButton">
-                    <a href="Project2.html">Learn More</a>
-                </div>
-
-            </div>
-
-            <div class="img">
-                <img src="Assets/Project2.png" alt="Bio-Integrated Composter">
-            </div>
-
+        <div class="SensorVib">
+          <h1>Vibration</h1>
+          <img src="Assets/Sensors/BMI160.svg" alt="INMP441">
+          <h2>This help him acknowladge and diffrentiate between a loud noise and quiet/random noise</h2>
         </div>
+
+        <div class="SensorAir">
+          <h1>Air Quality</h1>
+          <img src="Assets/Sensors/MQ135.svg" alt="INMP441">
+          <h2>This help him acknowladge and diffrentiate between a loud noise and quiet/random noise</h2>
+        </div>
+
+        <div class="SensorSound">
+          <h1>Sound Level</h1>
+          <img src="Assets/Sensors/INMP441.svg" alt="INMP441">
+          <h2>This help him acknowladge and diffrentiate between a loud noise and quiet/random noise</h2>
+        </div>
+      </div>
     </div>
 
+  </div>
+  </div>
 
-    <div class="Project3">
-        <div class="Project3Heading">
-            <h1>Project #003</h1>
-        </div>
+  <div class="WhyBuildThis">
 
-        <div class="Project3Body">
+  </div>
 
-            <div class="img">
-                <img src="Assets/Project3.png" alt="Pewter Casting Project">
-            </div>
+  <div class="Ability">
+    <div class="CanCan't">
+      <h1>What he can do</h1>
+      <h1>What he can't do</h1>
+    </div>
+  </div>
+  </div>
 
-            <div class="Text">
-                <h1>Bamboo, a Business Plan Project</h1>
-                <h2>This project is consumer driven as I designed a sustainable food-grade lunch box</h2>
-                <h2>I'm inspired by Indonesian traditional snack that's called "putu"</h2>
-                <h2>Putu is a traditional coconut shavings steamed snack that steamed in bamboo stalk that gives it a
-                    rich grassy aroma</h2>
-                <h2>The way this cake is cooked gave me an idea to use bamboo as a sustainable material as it grows
-                    rapidly and can be composed</h2>
 
-                <div class="MoreButton">
-                    <a href="https://drive.google.com/file/d/19gNnoK2p7HSifSgyCIsiXcET6hjtIfJ0/view?usp=sharing">Learn
-                        More</a>
-                </div>
-
-            </div>
-
-        </div>
+  <div class="ColorPalette">
+    <div class="Swatch" style="background: #201D1C">
+      <span>#201D1C</span>
     </div>
 
-    <div class="ModelProjectHeading">
-        <h1>3D Models by Asta</h1>
+    <div class="Swatch" style="background: #EC4624">
+      <span>#EC4624</span>
     </div>
 
-    <div class="ModelProjectBody">
+    <div class="Swatch" style="background: #E2DAC2">
+      <span>#CFC3B6</span>
+    </div>
 
-        <div class="Project1" id="Research">
-            <div class="Project1Body">
-                <div class="img">
-                </div>
-                <div class="Text">
-                    <div class="ModelProjectBody">
+    <div class="Swatch" style="background: #015D67">
+      <span>#015D67</span>
+    </div>
+  </div>
 
-                        <div class="LegV3">
-                            <div class="Model">
-                                <iframe title="Leg V3" frameborder="0" allowfullscreen mozallowfullscreen="true"
-                                    webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking"
-                                    xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered
-                                    web-share
-                                    src="https://sketchfab.com/models/8698e56a7ae94fe880816c1f937d7918/embed?autospin=1&autostart=1&transparent=1&ui_theme=dark">
-                                </iframe>
-                            </div>
 
-                            <div class="ModelText">
-                                <h1>Leg V3</h1>
-                                <h2>This is the latest model of Shadow Hunter's leg</h2>
-                            </div>
-                        </div>
-
-                        <div class="LegV3">
-                            <div class="Model">
-                                <iframe title="Initial design 1" frameborder="0" allowfullscreen
-                                    mozallowfullscreen="true" webkitallowfullscreen="true"
-                                    allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking
-                                    execution-while-out-of-viewport execution-while-not-rendered web-share
-                                    src="https://sketchfab.com/models/22f0ad0bfbf346298c36f9086daeff27/embed?autospin=1&autostart=1&transparent=1&ui_theme=dark">
-                                </iframe>
-                            </div>
-
-                            <div class="ModelText">
-                                <h1>Approved design</h1>
-                                <h2>This is the design that meet the rewuirements and brief and are apporved by my
-                                    supervisor to further designed to be more fitting to the requirement and design
-                                    brief.
-                                </h2>
-                            </div>
-                        </div>
-
-                        <div class="LegV3">
-                            <div class="Model">
-                                <iframe title="Initial Design 7" frameborder="0" allowfullscreen
-                                    mozallowfullscreen="true" webkitallowfullscreen="true"
-                                    allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking
-                                    execution-while-out-of-viewport execution-while-not-rendered web-share
-                                    src="https://sketchfab.com/models/33a7e9d46d3841e0ab85733ea5a1c22f/embed?autospin=1&autostart=1&transparent=1&ui_theme=dark">
-                                </iframe>
-                            </div>
-
-                            <div class="ModelText">
-                                <h1>Initial design 7</h1>
-                                <h2>Rejected due to inability to hold compost and contain the smell and moisture inside
-                                </h2>
-                            </div>
-                        </div>
-
-                        <div class="LegV3">
-                            <div class="Model">
-                                <iframe title="Initial Design 1" frameborder="0" allowfullscreen
-                                    mozallowfullscreen="true" webkitallowfullscreen="true"
-                                    allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking
-                                    execution-while-out-of-viewport execution-while-not-rendered web-share
-                                    src="https://sketchfab.com/models/e85aa22ecbd64b549a9c0f1fe40d0892/embed?autospin=1&autostart=1&transparent=1&ui_theme=dark">
-                                </iframe>
-                            </div>
-
-                            <div class="ModelText">
-                                <h1>Initial design 1</h1>
-                                <h2>Rejected due to the aesthetic resemble a pasta maker which the client despise off.
-                                </h2>
-                            </div>
-                        </div>
-
-                        <div class="LegV3">
-                            <div class="Model">
-                                <iframe title="Initial design 9" frameborder="0" allowfullscreen
-                                    mozallowfullscreen="true" webkitallowfullscreen="true"
-                                    allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking
-                                    execution-while-out-of-viewport execution-while-not-rendered web-share
-                                    src="https://sketchfab.com/models/c0e6aabb564e415aa61604835913ba09/embed?autospin=1&autostart=1&transparent=1&ui_theme=dark">
-                                </iframe>
-                            </div>
-
-                            <div class="ModelText">
-                                <h1>Initial design 9</h1>
-                                <h2>Rejected due to the aesthetic resemble a pasta maker which the client despise off.
-                                </h2>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="Footer">
-            <h1>Contact Me</h1>
-            <h2>Email: <a
-                    href="https://mail.google.com/mail/?view=cm&fs=1&to=aryasatyaardy@gmail.com&su=Project%20Inquiry&body=Hello%20Asta%2C%0A%0AI%20visited%20your%20portfolio%20and..."
-                    target="_blank">aryasatyaardy@gmail.com</a></h2>
-            <h2>Instagram: <a href="https://www.instagram.com/asta_does_stuff/">@asta_does_stuff</a></h2>
-            <h2>Github: <a href="https://github.com/aryasatyaardy-cell">@Asta_does_stuff</a></h2>
-            <h2>Stardance <a href=https://stardance.hackclub.com/@Asta_does_stuff/projects>@Asta_does_stuff</a></h2>
-        </div>
-        </div> 
+  <script src="Web.js"></script>
 </body>
+
+</html>

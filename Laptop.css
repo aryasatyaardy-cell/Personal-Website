@@ -1,0 +1,291 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #E2DAC2;
+  color: #201D1C;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.ColorPalette {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 20px;
+}
+
+.Swatch {
+  width: 120px;
+  height: 120px;
+  border-radius: 8px;
+
+  display: flex;
+  align-items: end;
+  justify-content: center;
+
+  padding-bottom: 10px;
+  box-sizing: border-box;
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.Swatch span {
+  font-family: 'Space Mono', monospace;
+  font-size: 12px;
+  color: white;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 4px;
+  border-radius: 3px;
+}
+
+#ThemeToggle {
+  background-color: #EC4624;
+  color: #E2DAC2;
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (min-width: 901px) {
+  body {
+    font-size: 5vw;
+    padding: 2%;
+
+    font-family: 'Chakra Petch', monospace;
+  }
+
+  /* Header */
+
+  .FakeHeader {
+    height: 10vw;
+    z-index: 5;
+  }
+
+  .Header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    align-items: center;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+
+    margin: 2%;
+
+    border: 0.5vw solid #EC4624;
+    border-radius: 5vw;
+
+    background-color: #E2DAC2;
+
+    backdrop-filter: blur(5px);
+
+    transition: 0.1s ease-in-out;
+  }
+
+  .Header:hover {
+    scale: 1.05;
+  }
+
+  .Header h1,
+  .Header .HeaderLinks {
+    font-family: 'Chakra Petch', monospace;
+    font-size: .5em;
+  }
+
+  .Header .HeaderLinks {
+    display: flex;
+
+    margin-right: 2vw;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 2vw;
+  }
+
+  .Header .HeaderLinks a {
+    background-color: #EC4624;
+    padding: 0.5vw 1vw;
+    border-radius: 3vw;
+
+    font-weight: bold;
+
+    color: #E2DAC2;
+
+    text-decoration: none;
+  }
+
+  .Header .HeaderLinks button {
+    background-color: #EC4624;
+    padding: 0.5vw 1vw;
+    border-radius: 3vw;
+
+    color: #E2DAC2;
+
+    font-size: .5em;
+
+    border: none;
+    cursor: pointer;
+  }
+
+  .Header .HeaderLinks a:hover {
+    background-color: #E2DAC2;
+    color: #EC4624;
+  }
+
+  .Header h1 {
+    margin-left: 2vw;
+    background-color: #E2DAC2;
+    padding: 0.5vw 1vw;
+    border-radius: 3vw;
+
+    color: #EC4624;
+    font-weight: bold;
+  }
+
+  .Header h1:hover {
+    background-color: #EC4624;
+    color: #E2DAC2;
+  }
+
+  /* Welcome */
+
+  .FakeWelcome {
+    padding-bottom: 3vw;
+  }
+
+  .Welcome {
+    display: flex;
+    flex-wrap: wrap;
+
+    align-items: center;
+    justify-content: center;
+
+    padding-top: 3vw;
+    padding-bottom: 3vw;
+
+    gap: 1vw;
+
+    margin: 0;
+  }
+
+  .Welcome h1,
+  .Welcome h2,
+  .Welcome h3 {
+    height: max-content;
+    width: max-content;
+
+    margin: 0;
+    padding: 0.5vw 1vw;
+    border-radius: 2vw;
+
+    background-color: #ffc567;
+    border: 0.4vw #201D1C solid;
+
+    color: #201D1C;
+
+    font-size: 1em;
+
+    transition: 0.1s ease-in-out;
+
+    z-index: 1;
+  }
+
+
+  .Welcome h1 {
+    transform: rotate(-1.5deg);
+  }
+
+  .Welcome h2 {
+    transform: rotate(-.5deg);
+  }
+
+  .Welcome h3 {
+    transform: rotate(1deg);
+  }
+
+  .Welcome h1:hover,
+  .Welcome h2:hover,
+  .Welcome h3:hover {
+    background-color: #201D1C;
+    color: #ffc567;
+    transform: scale(1.05);
+    transform: rotate(0deg);
+  }
+
+  /* SubWelcome */
+
+  .SubWelcome {
+    margin: 0;
+
+    border-top: 0.1vw solid #201D1C;
+    border-bottom: 0.1vw solid #201D1C;
+
+    text-align: center;
+
+    --Padding: 5vw;
+    padding-left: var(--Padding);
+    padding-right: var(--Padding);
+    padding-top: 2vw;
+    padding-bottom: 2vw;
+
+    margin-left: var(--Padding);
+    margin-right: var(--Padding);
+    margin-top: 3vw;
+  }
+
+  .SubWelcome h1 {
+    margin: 0;
+    font-size: .5em;
+    font-weight: 400;
+  }
+
+
+  /* Intro */
+
+  .FakeIntro {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+  }
+
+  .Intro {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .IntroImage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #fc7da8;
+    border: 0.1vw solid #201D1C;
+    border-radius: 5vw;
+
+    padding: 2vw;
+  }
+
+  .IntroImage img{
+    width: 100%;
+    height: 100%;
+
+    object-fit:cover;
+    aspect-ratio: 1/1;
+    overflow: hidden;
+    border-radius: 4vw;
+  }
+
+  .IntroImage img:hover > .IntroImage {
+    scale: 2vw;
+  }
+}
