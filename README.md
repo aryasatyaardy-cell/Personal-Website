@@ -1,113 +1,171 @@
-# Easy to Edit Personal Website
-This website are made to be easily accessed and edited so you can easily make your own personalised website!
+# Personal Website
+The design principle behind this is that I want to make an easily expandable website. Instead of having to build a new web page from scratch, users can just copy and paste a HTML project section to change the image, title, and description.
 
-Mainly, the purpose of this web is to showcase my past projects so I can showcase it easily to people, as I wanted to get a scholarship after highschool to study overseas
+For my website, it's focused on documenting my engineering journey from initial design to manufacturing while showcasing the process put into it
 
-## Folder Structure
+## Features
+- **Expandable Project Sections**
 
+Add new projects by copying existing HTML and simply modify their conten.
+
+- **Project Documentation**
+
+Dedicated pages for documenting individual projects, including design requirements and development processes.
+
+- **3D Model Integration**
+
+I embed Sketchfab models to showcase CAD designs directly on the website, you can upload your own 3D model to sketchfab and paste the iframe link to the iframe link in your site
+
+You can follow this tutuorial
+>- [Uploading 3D models to sketchfab](https://youtu.be/VWjYbb8t7Iw?si=B6ACS7hz_SMFcNeg)
+>- [Iframe](https://youtu.be/vFE5qgkJ1jQ?si=9EEnms2we1iDFG3n)
+
+- **Personal Profile**
+
+An About Me page containing personal information and your background
+
+- **Custom Styling**
+
+A centralized CSS stylesheet for managing the website's appearance easily (you probably don't need to edit this tho)
+
+- **External Resources**
+
+Links to project documents, social media, and other platforms with hyperlinks!
+
+Just follow this format:
+`<a href="www.yourlink.com">What you want the web to display</a>`
+
+## Project Structure
 ```
-.
-├── index.html        # Homepage, briefly showcase your projects  
-├── about.html        # Your [About Me], duh
-├── Project1.html     # Go deep into your projects  
-├── Project2.html     # Go deep into your projects
-├── Main.css          # Shared styling file as I can't be bothered to make dozens if I can use it for all
-└── Assets/           # Assets that your web use such as .png, .svg, or others
-    ├── Example.png
-```
-
-## Customising
-``` <h1></h1> ``` Is used for titles
-
-``` <h2></h2> ``` Is used for main texts, jus plain ol' boring texts
-
-``` <h3></h3> ``` Same like ``` <h2></h2> ``` but for lists, it have a gap of margin between the ``` <h3> ``` and the right side
-
-## in ``` index.html ```
-Which is your homepage to showcase your project briefly
-
-First is the project section which contained in ``` <div class="Project"> ```, you can always copy and paste it and add numbers after "Project" such as ``` <div class=Project1> ``` and add it in the ``` Main.css ``` file, more in ``` <div class="Project"> ```:
-
-## Project div Example
-I will be using ``` <div class="Project3> ``` as example
-
-``` <div class="Project3Heading"> ``` Is used to add the number or date of your project in ``` <h1></h1> ```
-
-``` <div class="Project3Body"> ``` Is used to explain your project briefly
-
-### In ``` <div class="Project3Body"> ```
-``` <div class="img"> ``` To replace image with your own project, I strongly suggesting picture in 1:1 ratio
-
-``` <h1><h2><h3> ``` Is the text, the diffrence between h1, h2, h3 is explained on line 19
-
-``` <div class="MoreButton"> ``` Is a button that when a user press, it direct them to ``` Project1.html ```, OR other external web
-
-## Other Stuff
-``` <div class="Project3"> ``` Is algined to the right
-
-``` <div class="Project2"> ``` Is aligned to the left
-
-This is for a criss cross effect
-
-Also, it doesn't matter how many projects you put, keep ``` <div class="Project3"> ``` or ``` <div class="Project2"> ``` as it is, but never put it in another ``` <div class="Project3"> ``` or ``` <div class="Project2"> ```
-
-# ``` Index.html ``` Structure
-## Project
-``` 
-<div class="Project3">
-        <div class="Project3Heading">
-            <h1>Project count/date</h1>
-        </div>
-
-        <div class="Project3Body">
-
-            <div class="img">
-                <img src="Assets/YourImage.png" alt="YourImageTitle">
-            </div>
-
-            <div class="Text">
-                <h1>Title of Your Project</h1>
-                <h2>Brief explanation of your text</h2>   ## You can always use one ``` <h2></h2> ```, but to add a new pharagraph, use new ``` <h2></h2> ``` 
-                
-                <div class="MoreButton">
-                    <a href="ThisProjectsFullExplanation.html">Learn More</a>
-                </div>
-
-            </div>
-
-        </div>
-    </div>
-    
+Personal-Web-Old/
+│
+├── Assets/
+│   ├── Project1.png
+│   ├── Project2.png
+│   └── Project3.png
+│
+├── Main.css
+│
+├── index.html
+├── about.html
+│
+├── Project1.html
+├── Project2.html
+│
+└── README.md
 ```
 
-## 3D Model
+
+## Adding Your Project!
+This is what I'm talking about, so the main project that you can copy paste is located in index.html , for this example, I'm using line 41-67 (unintended pun)
+
+```
+41  <div class="Project3">
+42      <div class="Project3Heading">
+43          <h1>Project #001</h1>
+44      </div>
+45
+46      <div class="Project3Body">
+47
+48          <div class="img">
+49              <img src="Assets/Project1.png" alt="Pewter Casting Project">
+50          </div>
+51
+52          <div class="Text">
+53              <h1>Pewter Casting Project</h1>
+54              <h2>For this project, I created a pewter casting of a necklace.</h2>
+55              <h2>I designed the necklace using CAD software
+56                  and then created a mold for the casting process. The final product was a beautiful and unique piece
+57                  of jewelry that I was proud to create.</h2>
+58              <h2>This is my first engineering project where I applied my knowledge of materials and manufacturing
+59                  processes with computer aided design process</h2>
+60              <div class="MoreButton">
+61                  <a href="Project1.html">Learn More</a>
+62              </div>
+63
+64          </div>
+65
+66      </div>
+67  </div>
 ```
 
-<div class="Project1" id="Research">
-            <div class="Project1Body">
-                <div class="img">
-                </div>
-                <div class="Text">
-                    <div class="ModelProjectBody">
+What line 41 - 67 looks like
+<img width="1623" height="653" alt="image" src="https://github.com/user-attachments/assets/ff4cff21-a138-420f-b644-cbb382016654" />
 
-                        <div class="LegV3">
-                            <div class="Model">
-                                <iframe title="Leg V3" frameborder="0" allowfullscreen mozallowfullscreen="true"
-                                    webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking"
-                                    xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered
-                                    web-share
-                                    src="https://sketchfab.com/models/8698e56a7ae94fe880816c1f937d7918/embed?autospin=1&autostart=1&transparent=1&ui_theme=dark">
-                                </iframe>
-                            </div>
 
-                            <div class="ModelText">
-                                <h1>Leg V3</h1>
-                                <h2>This is the latest model of Shadow Hunter's leg</h2>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        
+**Project Layout**
+
+So there are two layout that I've made for you guys to use, first is ```<div class="Project3">``` that put the project image on the left and project description on the right. On the other hand, ```<div class="Project2">``` is the opposite arrangement
+
+**Project Number**
+
+In line 43 `<h1>Project #001</h1>` in `<div class="Project3Heading">`, you can change the project number
+
+**Project Image**
+
+In line 49 `<div class="img">`, you can change the pic by editing `<img src="Assets/Project1.png" alt="Pewter Casting Project">` and changing the `Assets/Project1.png` to your own image, make sure you have the actual picture located in your local folder first
+
+**Project Title**
+
+In line 53 `<div class="Text">`, you can change the title to your own title by replacing the text in between the `<h1> </h1>` of `<h1>Pewter Casting Project</h1>`
+
+**Project Description**
+
+Troughout line 54 - 59 `<div class="Text">`, you can add descriptions similiar with changing the title, by changing the text in between `<h2> </h2>`. If you want to add new line, just add new `<h2> </h2>` bellow your previous one
+
+**Hyperlinks**
+Of course this section is just a summary, you can direct users to hyperlink outside this web by editing line 61 `<a href="Project1.html">Learn More</a>`, change the `Project1.html` to your own link, and change the text between `<a> </a>` to change what the button says on the website
+
+> **To summarize**
+> 1. Open index.html.
+> 2. Find an existing project section.
+> 3. Copy the entire project container.
+> 4. Paste it below the existing projects.
+> 5. Change the project number, title, description, image, and link.
+> 6. Add the corresponding image to the Assets/ folder.
+
+Note: You can always make a new website for individual project like what I did with `Project1.html` and `Project2.html` but you can just add your complete project info as a pdf file into your google drive, set it to public, and copy the share link and put that in the hyperlink section
+
+## About Me
+In about.html in this particular code
+
 ```
+48  <div class="Text">
+49      <h1>About Me</h1>
+50      <h2>I’m Asta (also known as Arya), a 16 years old student and aspiring engineer interested in turning
+51          ideas into practical technology.</h2>
+52      <h2>My interests span engineering design, robotics, embedded systems, and marine technology. I enjoy
+53          working across both hardware and software—from designing mechanical systems and building prototypes
+54          to programming microcontrollers and developing the systems that connect everything together.</h2>
+55      <h2>Many of my projects start as questions: Could this be built differently? Could it be more efficient?
+56          Could technology make this problem easier to solve? I use experimentation, iteration, and
+57          problem-solving to turn those questions into working prototypes.</h2>
+58      <h2>My current work includes projects involving IoT, robotics, sensors, embedded systems, and mechanical
+59          design. One of my main projects is Shadow Hunter, a quadruped robot designed to collect
+60          environmental data in disaster-affected areas while minimizing the need to expose human responders
+61          to potential hazards.</h2>
+62      <h2>I’m particularly interested in engineering that has a real-world purpose, especially technology that
+63          can contribute to disaster response, sustainable development, and the exploration of Indonesia’s
+64          marine environment.</h2>
+65      <h2>This website documents the projects I’ve built, the problems behind them, and what I’ve learned
+66          along the way.</h2>
+```
+
+You can change the description just like the one I told you before, `<h1> for heading <h2>` for descriptions, add more `<h2>` to start a new line, same thing goes for changing the picture
+
+## Other FYIs
+This website uses a few external services:
+1. Google Fonts – Loads the Space Mono typeface.
+2. Sketchfab – Displays interactive 3D models through embedded iframes.
+3. Google Drive – Hosts some external project documentation.
+
+and obviously you need an internet connection for these external resources to load
+
+## Author
+Asta (2026)
+
+GitHub: @aryasatyaardy-cell
+
+Instagram: @asta_does_stuff
+
+Built and maintained by Asta.
