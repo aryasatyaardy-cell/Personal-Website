@@ -16,6 +16,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
+  <script defer src="Web.js"></script>
+
   <!-- Chakra Petch -->
   <link
     href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
@@ -27,14 +29,19 @@
 
 
 
-<body>
+<body class="">
   <div class="FakeHeader">
     <div class="Header">
       <h1>SpiderWeb</h1>
 
       <div class="HeaderLinks">
         <a id="HomeLink" href="">Home</a>
-        <a id="GitLink" href="">GitHub Repo</a>
+        <a id="GitLink" target="_blank" href="https://github.com/aryasatyaardy-cell">GitHub</a>
+        <a id="GitLink" target="_blank" href="https://www.instagram.com/asta_does_stuff/">Insta</a>
+        <button id="ThemeSwitch">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#e3e3e3"><path d="M12,21q-3.75,0-6.38-2.63T3,12T5.63,5.63T12,3q0.35,0 0.69,0.02q0.34,0.02 0.66,0.07q-1.03,0.73-1.64,1.89T11.1,7.5q0,2.25 1.57,3.82T16.5,12.9q1.38,0 2.53-0.61t1.88-1.64q0.05,0.33 0.07,0.66T21,12q0,3.75-2.63,6.38T12,21Z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#e3e3e3"><path d="M8.46,15.54Q7,14.08 7,12Q7,9.92 8.46,8.46T12,7t3.54,1.46T17,12t-1.46,3.54T12,17q-2.07,0-3.54-1.46ZM5,13H1V11H5v2Zm18,0H19V11h4v2ZM11,5V1h2V5H11Zm0,18V19h2v4H11ZM6.4,7.75L3.88,5.32L5.3,3.85l2.4,2.5L6.4,7.75Zm12.3,12.4l-2.42-2.52l1.32-1.38l2.52,2.43L18.7,20.15ZM16.25,6.4l2.43-2.52L20.15,5.3l-2.5,2.4l-1.4-1.3ZM3.85,18.7l2.53-2.43L7.75,17.6L5.33,20.13L3.85,18.7Z"/></svg>
+        </button>
       </div>
 
     </div>
@@ -43,16 +50,18 @@
 
   <div class="FakeWelcome">
     <div class="Welcome">
-      <h1>Welcome</h1>
-      <h2>to</h2>
-      <h3>SpiderWeb</h3>
+      <h1 class="HiddenWelcome">Welcome</h1>
+      <h2 class="HiddenWelcome">to</h2>
+      <h3 class="HiddenWelcome">xX_Shadow_Hunter_Xx</h3>
     </div>
 
-    <div class="SubWelcome">
-      <h1>This website is built to showcase an arduino based disaster mitigation spider-bot that I design, and this
-        website is also the most well-made website that I made during highschool, so do hangout here a bit hehe :D</h1>
+    <div class="SubWelcome  ">
+      <h1>A dedicated website built by Asta to showcase his biggest project that he made during his highschool (in his
+        final year btw, which is crazy)</h1>
+      <h1>xX_Shadow_Hunter_Xx</h1>
     </div>
   </div>
+
 
   <div class="FakeIntro">
     <div class="Intro">
@@ -64,75 +73,758 @@
       <img src="Assets/SpiderSwag.svg" alt="SpiderSwag">
       <h1>Final Version of Him</h1>
     </div>
+  </div>
 
-    <div class="FakeSensors">
-      <div class="WhatIsIt">
-        <h1>His sensors</h1>
-      </div>
 
-      <div class="Sensors">
-        <div class="SensorTemp">
-          <h1>Temperature and Humidity</h1>
-          <img src="Assets/Sensors/DHT22.svg" alt="INMP441">
-          <h2>This help him acknowladge and diffrentiate between a loud noise and quiet/random noise</h2>
-        </div>
-
-        <div class="SensorVib">
-          <h1>Vibration</h1>
-          <img src="Assets/Sensors/BMI160.svg" alt="INMP441">
-          <h2>This help him acknowladge and diffrentiate between a loud noise and quiet/random noise</h2>
-        </div>
-
-        <div class="SensorAir">
-          <h1>Air Quality</h1>
-          <img src="Assets/Sensors/MQ135.svg" alt="INMP441">
-          <h2>This help him acknowladge and diffrentiate between a loud noise and quiet/random noise</h2>
-        </div>
-
-        <div class="SensorSound">
-          <h1>Sound Level</h1>
-          <img src="Assets/Sensors/INMP441.svg" alt="INMP441">
-          <h2>This help him acknowladge and diffrentiate between a loud noise and quiet/random noise</h2>
-        </div>
-      </div>
+   <div class="ThisIs">
+    <div class="ThisIsHeading1">
+      <h1>This</h1>
+      <h2>is</h2>
+      <h3>What</h3>
     </div>
 
-  </div>
+    <div class="ThisIsHeading2">
+      <h1>His</h1>
+      <h2>Model</h2>
+      <h3>Looks</h3>
+      <h4>Like</h4>
+    </div>
+    
+
+    <div class="ThisIsModel">
+      <iframe title="Final V4" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true"
+        allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport
+        execution-while-not-rendered web-share
+        src="https://sketchfab.com/models/d52a424cbcba4470a6ca8e384295dc77/embed?autostart=1&transparent=1"> </iframe>
+    </div>
   </div>
 
   <div class="WhyBuildThis">
+    <div class="Question">
+      <h1>Why I design this robot?</h1>
+    </div>
+
+    <div class="First">
+      <div class="img">
+        <div class="ImageOne">
+          <img src="Assets/Why/Ring.png">
+        </div>
+      </div>
+
+      <div class="Answer">
+        <h1>Due to the geopgraphic structure of Indonesia that sit it on top of the ring of fire (meeting point of
+          major
+          tectonic plate), Indonesia have a higher natural disaster intensity, mainly earthquake and active volcanoes.
+        </h1>
+      </div>
+    </div>
+
+    <div class="Second">
+      <div class="img">
+        <div class="ImageOne">
+          <img src="Assets/Why/Power.png">
+        </div>
+      </div>
+
+      <div class="Answer">
+        <h1>Earthquake can easily cut-off elevtricity supply of an area and it have a higher follow-up earthquake
+          chance
+          that put rescue workers at risk</h1>
+      </div>
+    </div>
+
+    <div class="Third">
+      <div class="img">
+        <div class="ImageOne">
+          <img src="Assets/Why/Rescue.png">
+        </div>
+      </div>
+
+      <div class="Answer">
+        <h1>When rescue group is occupied while rescuing civillian off rubbles,
+          we need more people to cover data gathering. This is where Shadow Hunter shines the most!</h1>
+      </div>
+    </div>
+  </div>
+
+  <h1 class="Conclusion">This is why I've integrated 4 enviromental sensor inside Shadow Hunter</h1>
+
+
+
+
+  <div class="FakeSensors">
+    <div class="WhatIsIt">
+      <h1>Integrated enviromental sensor</h1>
+    </div>
+
+    <div class="Sensors">
+      <div class="SensorTemp">
+        <div class="SensorComponents">
+          <h1>Temp and Humidity</h1>
+          <h1>DHT22</h1>
+        </div>
+
+        <div class="SensorComponents">
+          <img src="Assets/Sensors/DHT22.svg" alt="DHT22">
+        </div>
+
+        <div class="SensorComponentsDesc">
+          <h2>Yk, the presence of abnormmally high temperature may indicate there's an open flame nearby?, also the
+            humidity was unplanned, but the sensor have it already</h2>
+        </div>
+
+        <div class="SensorComponentsHyperLink">
+          <a target="_blank"
+            href="https://www.amazon.com/SATUY-DHT22-AM2302-Temperature-Electronic/dp/B0FCLX5GTZ/ref=sr_1_1?crid=1OE0JZIPYX3LZ&dib=eyJ2IjoiMSJ9.so-9tZY_cefPDFmjSb73hn0XtwG66oS9U3BtUavDTe5YQswdttGF_siSXyGwaCXSumiJoctaMjcv13bVrG1hpmtLym1Ug3ghZyX0rdPwFLGsaZhDjNJ7oDJh8QZ5hmCTHHdQa5iMMBbf2RIIIeFb_BFhhQg9jCfixPb027WNvhi9vXpsI9TRmPXbL6-h-g4MPTixarOcbMf7UBNUu3Mqam0w2tF3IXo5O6y6tARftEE.1tZSKsBcAGCAG0z8Bu7TLxt4I1wQAc3xGNroxDHqRmE&dib_tag=se&keywords=dht22&qid=1796637324&sprefix=dht2%2Caps%2C420&sr=8-1">Amazon
+            Link</a>
+        </div>
+      </div>
+
+      <div class="SensorVib">
+        <div class="SensorComponents">
+          <h1>Vibration</h1>
+          <h1>BMI160</h1>
+        </div>
+
+        <div class="SensorComponents">
+          <img src="Assets/Sensors/BMI160.svg" alt="BMI160">
+        </div>
+
+        <div class="SensorComponentsDesc">
+          <h2>Shake that ground up! this sensor help him detect vibration from earthquake, this sensor can also be
+            coded
+            to acknowladge Spider's orientation and speed.</h2>
+        </div>
+
+        <div class="SensorComponentsHyperLink">
+          <a target="_blank"
+            href="https://www.amazon.com/GY-BMI160-velocity-gyroscope-gravity-acceleration/dp/B0D54R3WYX/ref=sr_1_5?crid=2X4VI6G5WPDKE&dib=eyJ2IjoiMSJ9.fTDbOKe9fAhyGCuthEEKHvpK8r2jhng7sGCki2eu3ZmQcXqkHQxS0H-KBIp1OS8nwKhIQYykS_mLZqcT098CS7_3a03yyHP6ubNTEIyUuOU4QnXQKqDSQ7nQb2BsG2KDYpCHtiJ6tVXHYgXTKZjW8qrzVRJQm4C4QNgHmZE9g-IzDTyaS7hrtsUuRFgG-WCI5AO3hU6ZTHyEUlTMAhwZZLDe6Dcbj7XtPphCR68W0Tg.iVViYZjgB3FOqCj6CWtjXGJH5nd4hcIC3OSpBU8IEaY&dib_tag=se&keywords=bmi160&qid=1796637404&sprefix=bmi16%2Caps%2C399&sr=8-5">Amazon
+            Link</a>
+        </div>
+      </div>
+
+      <div class="SensorAir">
+        <div class="SensorComponents">
+          <h1>Air Quality</h1>
+          <h1>MQ135</h1>
+        </div>
+
+        <div class="SensorComponents">
+          <img src="Assets/Sensors/MQ135.svg" alt="MQ135">
+        </div>
+
+        <div class="SensorComponentsDesc">
+          <h2>Pollution clogging your nose? well, Shadow Hunter doesn't have a nose!, so he can assess air quality in
+            a
+            burning building without inhaling harmfull CO2 :D</h2>
+        </div>
+
+        <div class="SensorComponentsHyperLink">
+          <a target="_blank"
+            href="https://www.amazon.com/WCDZSU-MQ-135-Quality-Sensor-Current/dp/B0HLRSLWXK/ref=sr_1_5?crid=2PXGHD5FNSMD6&dib=eyJ2IjoiMSJ9.tM0qpJqlrveDuC1iPnkJEUuDbkEfEb5PZ9X_R-VYkG_-DUFg6kuQNbgqxkW1BxY336bWpLM6Ra-hko90LOTW5GF3HlidOc_6IXzsV0CyDka84DQWPwe2B8RT_nPGKdVTWRJWT3LbqERPXhYuBthZobiWAv1B4rCiuzWpk_VI2314APN9Mh9RZaRhFkM4knVJA8HJToGl55KztIsG01qovAi0xWEJryNZffd5fEXL3Ms.0Bn5o20avbUyKRQk6c1e7uYF9ZvceYkRiDkwwWDDuVU&dib_tag=se&keywords=mq135&qid=1796637473&sprefix=q135%2Caps%2C426&sr=8-5">Amazon
+            Link</a>
+        </div>
+      </div>
+
+      <div class="SensorSound">
+        <div class="SensorComponents">
+          <h1>Sound Level</h1>
+          <h1>INMP441</h1>
+        </div>
+
+        <div class="SensorComponents">
+          <img src="Assets/Sensors/INMP441.svg" alt="INMP441">
+        </div>
+
+        <div class="SensorComponentsDesc">
+          <h2>This help him acknowladge and diffrentiate between a loud noise and quiet/random noise, ok... basically
+            this is a microphone that I cba to code, so its just sending raw volume data</h2>
+        </div>
+
+        <div class="SensorComponentsHyperLink">
+          <a target="_blank"
+            href="https://www.amazon.com/Fidelities-Omnidirectional-Microphones-Capturing-Surround/dp/B0H9X4R48P/ref=sr_1_7?crid=1KC6A30DP8OP9&dib=eyJ2IjoiMSJ9.QE9Zfr54bGqTguwtgUSKCa_IAIT0Uw1AESsnmrk5F3YBISPJNFIoLfytCiPcEo5psRNJqYdg4b1ZlvLJby4QZMbc58QMLGXpFtSszB87yrTtmGnIQe7C_S4_K5uHsIqA1ITVbP3ru-_HYowXDOerdOS4il8pkKszSfJrF224EV8-RKRkjvLTuAEt18I-YNlOwuGlbHGVzUzi2_XQWCUrqwFkB6YRib9ZE5IQjNQ-Rfk.rY8rN977jC6eMWVLXY57Y6Epa954UA5tk5V51RveG8o&dib_tag=se&keywords=inmp441&qid=1796637510&sprefix=inmp4%2Caps%2C431&sr=8-7&th=1">Amazon
+            Link</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="FakeAbility">
+    <div class="CanCant">
+      <div class="Can">
+        <h1>What he can do</h1>
+      </div>
+
+      <div class="Cant">
+        <h1>What he can't do</h1>
+      </div>
+    </div>
+
+    <div class="DescCanCant">
+      <div class="List">
+        <h1>➤ Collect enviromental data</h1>
+        <h1>➤ Transmit those data to a website</h1>
+        <h1>➤ Run sensors separately to save power</h1>
+        <h1>➤ Log sensor activity</h1>
+        <h1>➤ Walk, duh</h1>
+      </div>
+
+      <div class="List">
+        <h1>➤ Jump</h1>
+        <h1>➤ Make ice cream (wip)</h1>
+        <h1>➤ Cry or show any form of emotion</h1>
+        <h1>➤ Concure the world (yet)</h1>
+        <h1>➤ Fly (I want this so bad tho)</h1>
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="FakeElectronics">
+    <div class="ElectronicTitle">
+      <h1>Components for xX_Shadow_Hunter_Xx</h1>
+    </div>
+
+    <div class="ElectronicHeading">
+      <div class="Name">
+        <h1>Name</h1>
+      </div>
+
+      <div class="PartModel">
+        <h1>Component Pic</h1>
+      </div>
+
+      <div class="PartMaterial">
+        <h1>Description</h1>
+      </div>
+
+      <div class="WhatPartDo">
+        <h1>Name & Link</h1>
+      </div>
+    </div>
+
+
+    <div class="Part">
+      <div class="Name">
+        <h1>Brain</h1>
+      </div>
+
+      <div class="PartModel">
+        <img src="Assets/Components/ESP32-S3.svg">
+      </div>
+
+      <div class="WhatPartDo">
+        <h1>The center, comand everything. That's why I use ESP32-S3 N16R8 because it offers more ram to process sensors
+        </h1>
+      </div>
+
+      <div class="PartMaterial">
+        <h1>ESP32-S3 N16R8</h1>
+
+        <a target="_blank"
+          href="https://www.amazon.com/Hosyond-Development-Dual-Mode-Compatible-ESP32-S3-WROOM-1/dp/B0F5QCK6X5/ref=sr_1_1?crid=1NFQQYEXDSAM9&dib=eyJ2IjoiMSJ9.tCPytjsAaXFcu00E-t-khd-ugIYG2IVsmBuILf3rDzEzfmr9u5l8I919eRMvmAX-76C9nJSuxUZc3KZFzwt6Cd9BQI0cctTKZKVX8VjmON3kJ9GN0VFq6n8aukRbq-79vKJlRfq6IDXxbpnpW_WBIV5-nhiNnqbSBom0LuTjJbR-IulhB9VtRlqBF7pmFCrUWvcm8Pvm-THQlQJzBej7D-rt387ZB6MsU7G_CJlt8CM.tro86fYlBLczKKe4mCuszDA3KAMvfZvuwncpFwAOBWo&dib_tag=se&keywords=esp32%2Bs3&qid=1796810520&sprefix=esp%2Caps%2C999&sr=8-1&th=1">Amazon</a>
+      </div>
+    </div>
+
+
+    <div class="Part">
+      <div class="Name">
+        <h1>Servo Driver</h1>
+      </div>
+
+      <div class="PartModel">
+        <img src="Assets/Components/PCA9685.svg">
+      </div>
+
+      <div class="WhatPartDo">
+        <h1>You will need this to control lots of servo, because if u use this, it reduce wire connection to your ESP32
+          to only 2 wire (SDA and SCL)!</h1>
+      </div>
+
+      <div class="PartMaterial">
+        <h1>PCA9685</h1>
+
+        <a target="_blank"
+          href="https://www.amazon.com/Dorhea-PCA9685-Interface-Controller-Raspberry/dp/B07RMTN4NZ/ref=sr_1_4?crid=1AH2BSCHC3THH&dib=eyJ2IjoiMSJ9.iNDY0ibkgSv3d80cCCCWD12a14y__3gpuaO7rjsMwTlEKgMhT_BDy9-h4WAU1fQKpO3ZCVvsXuw0cwKNeAJc_ScRXq0-P_FP0O5_yNsvQD8JCbDCW_8JYCfxJlYN2Yieupio1CGjuc9-uFtHWaLmj7SaD8aytGR3lpVute7GJeFohkoQ-j_MMOMLEci42VHx3jG37PKgoO7a50DLfHiue34jF6v3njTtvx3bsKnAr_I.AXckRb0A84GC3UtEpqteKdJcQW23jAP_1rbs3lyy33U&dib_tag=se&keywords=pca9685&qid=1796810565&sprefix=pca968%2Caps%2C442&sr=8-4&th=1">Amazon</a>
+      </div>
+    </div>
+
+    <div class="Part">
+      <div class="Name">
+        <h1>180° Servo</h1>
+      </div>
+
+      <div class="PartModel">
+        <img src="Assets/Components/Servo.svg">
+      </div>
+
+      <div class="WhatPartDo">
+        <h1>This is the main servo to move the leg around, I use 180° servo so it's easier to code, cus i can just
+          command it to go to a certain degree, and all metal servo so it worn out less while prototyping</h1>
+      </div>
+
+      <div class="PartMaterial">
+        <h1>180° all-metal MG90 Mini Servo</h1>
+
+        <a target="_blank"
+          href="https://www.amazon.com/Compatible-Raspberry-Project-Helicopter-Airplane/dp/B0925V3X2S/ref=sr_1_1?crid=4H3TEEHJ1RUJ&dib=eyJ2IjoiMSJ9.HDaRqLnDGtmy4kmhnrJHxmDVdR6PIWxttnMNEKGHXsx0d2JjERkxDVbWi2aJhSgPapQkd5Shlcw45YazIkh4Zvjy1rN_xBvX3U5WFXuZbnhEV15-oBlP27hS1zIkOk0T2ucFl5shRPiQs6D55MA2bPeJprT4n8vrbnJ3N1fEQAGXtd-ifiGCO1Ksc5dc-QTIibr99ZZNPu1D9Qs1eWuOu_RLQLqXGPghWHYzAAxtck6R9pefi4BqsDGNzvoeuboe7CkalgfQHPrznVIFWTuBoyfnI7w_7XzwRFQk3CK0ZP0.qt_xyTtrArfa4YjAx5nkTbtv9ezx3b3mDHLhpbqPUDk&dib_tag=se&keywords=180%2Bmg90%2Ball%2Bmetal%2Bservo%2B12%2Bpack&qid=1796810595&sprefix=180%2Bmg90%2Ball%2Bmetal%2Bservo%2B12%2Bpa%2Caps%2C469&sr=8-1&th=1">Amazon</a>
+      </div>
+    </div>
+
+    <div class="Part">
+      <div class="Name">
+        <h1>Phillips Screws</h1>
+      </div>
+
+      <div class="PartModel">
+        <img src="Assets/Components/PhillipsScrew.svg">
+      </div>
+
+      <div class="WhatPartDo">
+        <h1>I use the same long screw to save money, if u have extra budget, do buy a shorter/longer screws according to
+          what you need. Keep in mind, screwing all the part except the neck is mandatory.</h1>
+      </div>
+
+      <div class="PartMaterial">
+        <h1>M3x20mm Phillips Screw</h1>
+
+        <a target="_blank"
+          href="https://www.amazon.com/PHITUODA-Machine-Stainless-Phillips-Screw/dp/B0CTMP1BFM/ref=sr_1_1?crid=3SG95X1LY49EQ&dib=eyJ2IjoiMSJ9.5f1FmawnbsiCHSBapb6JIdUUmhEtXlbaHReEYziQesnkic72lCLk8O5Dac1kHbnxu704-eQbTiT39mrERMaebArcGRDnlkuU6i6PBKq3f7ccQ9xWWKTQBkp9JWyZwfpddxTqLUE3zIOQK7HvbQeYwOeRjp4rKKlwUm6defCs0SBsAboKM2woE3GIisXi5d2IjoKfxDfOQFNo_Q_WaLk_gFhLh1OeUMfJ9UrUxaZqX3w.0rFpDLO-d-QojO4uncWs3FUszzM5zLCiJp0qtGJscwQ&dib_tag=se&keywords=m3%2B20mm%2Bphillip%2Bscrew&qid=1796810624&sprefix=m3%2B20mm%2Bphillip%2Bsc%2Caps%2C485&sr=8-1&th=1">Amazon</a>
+      </div>
+    </div>
+
+    <div class="Part">
+      <div class="Name">
+        <h1>Hex Nut</h1>
+      </div>
+
+      <div class="PartModel">
+        <img src="Assets/Components/HexNut.svg">
+      </div>
+
+      <div class="WhatPartDo">
+        <h1>This one is more optional than the screws because I did NOT add any tolerance to all the 3D parts so the
+          screw can just sit there tightly. But u can obviously use this if ur a nerd.</h1>
+      </div>
+
+      <div class="PartMaterial">
+        <h1>M3x3mm Hexagon Nut</h1>
+
+        <a target="_blank"
+          href="https://www.amazon.com/binifiMux-M1-6-Stainless-Steel-200pcs/dp/B08N68W9SP/ref=sr_1_1?crid=1TPGKWMNVUO7T&dib=eyJ2IjoiMSJ9.BZQtLHKYf1D_0c0n1JWlYENN77TPzZB_auxJNFCzmw4-vUcLgPVGiWLspppUyeVcKdH-UtFhzt6uhIijCAnXe6N2joXuh9RVK__FLNVXkHCzRcpvFnJFKA3_UUZPMckZ46plUfq2rtclg4-s4s9hMQfALtfib_g3AyyH2iqljitu3VWYAV7v4Lw1c-OG5cIMPvuCJ2kXl6NIVEJ2dXt4yAmuy3LuXGADoXdq2egq1Ac.M10i0Z3Vt20JNHXjzCoYmYWPl_w5KSwLHHd1Rg0oDBU&dib_tag=se&keywords=m3%2B3mm%2Bhex%2Bnut&qid=1796810649&sprefix=m3%2Bmm%2Bhex%2Bnut%2Caps%2C419&sr=8-1&th=1">Amazon</a>
+      </div>
+    </div>
+
+    <div class="Part">
+      <div class="Name">
+        <h1>Spiral Cable Protector</h1>
+      </div>
+
+      <div class="PartModel">
+        <img src="Assets/Components/CableWrap.svg">
+      </div>
+
+      <div class="WhatPartDo">
+        <h1>do NOT use this to close off open wire, I use this only to group each leg's servo, cus each leg have 3
+          servo, I group it into a single of this to make it tidier and easier to maintain.</h1>
+      </div>
+
+      <div class="PartMaterial">
+        <h1>Spiral Cable Wrap</h1>
+
+        <a target="_blank"
+          href="https://www.amazon.com/Spiral-Management-Organizer-Computer-Inch-20Ft/dp/B0C3R5NL5W/ref=sr_1_3?crid=3GW2D30BEDUWU&dib=eyJ2IjoiMSJ9.-LNrLADddy7MA9AYkMp8zKKYeCbt1MaFx67WS63PzE4BpYLF7aJ9NZSlJ-tMmBUHVVwSi4ravE6FeU-0ukHRMPMpaTodU_D0ao1cNO-prYH4Hc8WGpgpSvc02pIToBQVPetcJ3vPfgOEyjxS_VUVio-ghobe8amEIxaVXB6JpTHtEPXxryF8X2nMVjNgAcq2MEiVLNd3YvPV9q7V3cydUhx61nNKlAcdeHoj2LONMhA.aP5cpPEpLyusSgNm53po4oiEDBKIR7AhSHVyCkpSfXQ&dib_tag=se&keywords=Spiral%2Bcable%2BTube&qid=1796810421&sprefix=spiral%2Bca%2Btube%2Caps%2C531&sr=8-3&th=1">Amazon</a>
+      </div>
+    </div>
+
+    <div class="Part">
+      <div class="Name">
+        <h1>Temp & Humidity Sensor</h1>
+      </div>
+
+      <div class="PartModel">
+        <img src="Assets/Sensors/DHT22.svg">
+      </div>
+
+      <div class="WhatPartDo">
+        <h1>I use this one and not DHT11 because DHT22 is far more accurate. And this particular sensor is already
+          callibrated to °C and humidity %</h1>
+      </div>
+
+      <div class="PartMaterial">
+        <h1>DHT22</h1>
+
+        <a target="_blank"
+          href="https://www.amazon.com/SATUY-DHT22-AM2302-Temperature-Electronic/dp/B0FCLX5GTZ/ref=sr_1_1?crid=1OE0JZIPYX3LZ&dib=eyJ2IjoiMSJ9.so-9tZY_cefPDFmjSb73hn0XtwG66oS9U3BtUavDTe5YQswdttGF_siSXyGwaCXSumiJoctaMjcv13bVrG1hpmtLym1Ug3ghZyX0rdPwFLGsaZhDjNJ7oDJh8QZ5hmCTHHdQa5iMMBbf2RIIIeFb_BFhhQg9jCfixPb027WNvhi9vXpsI9TRmPXbL6-h-g4MPTixarOcbMf7UBNUu3Mqam0w2tF3IXo5O6y6tARftEE.1tZSKsBcAGCAG0z8Bu7TLxt4I1wQAc3xGNroxDHqRmE&dib_tag=se&keywords=dht22&qid=1796637324&sprefix=dht2%2Caps%2C420&sr=8-1">Amazon</a>
+      </div>
+    </div>
+
+    <div class="Part">
+      <div class="Name">
+        <h1>Vibraton Sensor</h1>
+      </div>
+
+      <div class="PartModel">
+        <img src="Assets/Sensors/BMI160.svg">
+      </div>
+
+      <div class="WhatPartDo">
+        <h1>This is a gyroscope sensor which can measure velocity, orientation and vibration!, this sensor is really
+          sensitive but needed further callibration to display earthqauake intensity in magnitudo scale</h1>
+      </div>
+
+      <div class="PartMaterial">
+        <h1>BMI160</h1>
+
+        <a target="_blank"
+          href="https://www.amazon.com/GY-BMI160-velocity-gyroscope-gravity-acceleration/dp/B0D54R3WYX/ref=sr_1_5?crid=2X4VI6G5WPDKE&dib=eyJ2IjoiMSJ9.fTDbOKe9fAhyGCuthEEKHvpK8r2jhng7sGCki2eu3ZmQcXqkHQxS0H-KBIp1OS8nwKhIQYykS_mLZqcT098CS7_3a03yyHP6ubNTEIyUuOU4QnXQKqDSQ7nQb2BsG2KDYpCHtiJ6tVXHYgXTKZjW8qrzVRJQm4C4QNgHmZE9g-IzDTyaS7hrtsUuRFgG-WCI5AO3hU6ZTHyEUlTMAhwZZLDe6Dcbj7XtPphCR68W0Tg.iVViYZjgB3FOqCj6CWtjXGJH5nd4hcIC3OSpBU8IEaY&dib_tag=se&keywords=bmi160&qid=1796637404&sprefix=bmi16%2Caps%2C399&sr=8-5">Amazon</a>
+      </div>
+    </div>
+
+    <div class="Part">
+      <div class="Name">
+        <h1>Air Quality Sensor</h1>
+      </div>
+
+      <div class="PartModel">
+        <img src="Assets/Sensors/MQ135.svg">
+      </div>
+
+      <div class="WhatPartDo">
+        <h1>This is not the best sensor, but amongst the cheapest option to detect CO2 concentration, but it can't
+          differentiate between ammonia, carbon dioxide, benzene, and sulfur.</h1>
+      </div>
+
+      <div class="PartMaterial">
+        <h1>MQ135</h1>
+
+        <a target="_blank"
+          href="https://www.amazon.com/WCDZSU-MQ-135-Quality-Sensor-Current/dp/B0HLRSLWXK/ref=sr_1_5?crid=2PXGHD5FNSMD6&dib=eyJ2IjoiMSJ9.tM0qpJqlrveDuC1iPnkJEUuDbkEfEb5PZ9X_R-VYkG_-DUFg6kuQNbgqxkW1BxY336bWpLM6Ra-hko90LOTW5GF3HlidOc_6IXzsV0CyDka84DQWPwe2B8RT_nPGKdVTWRJWT3LbqERPXhYuBthZobiWAv1B4rCiuzWpk_VI2314APN9Mh9RZaRhFkM4knVJA8HJToGl55KztIsG01qovAi0xWEJryNZffd5fEXL3Ms.0Bn5o20avbUyKRQk6c1e7uYF9ZvceYkRiDkwwWDDuVU&dib_tag=se&keywords=mq135&qid=1796637473&sprefix=q135%2Caps%2C426&sr=8-5">Amazon</a>
+      </div>
+    </div>
+
+    <div class="Part">
+      <div class="Name">
+        <h1>Sound Level Sensor</h1>
+      </div>
+
+      <div class="PartModel">
+        <img src="Assets/Sensors/INMP441.svg">
+      </div>
+
+      <div class="WhatPartDo">
+        <h1>This is an omnidirectional microphone that u can use to acquire stereo audio, I'm too lazy so I only display
+          sound level data, but further callibration is needed to display dB data scale tho...</h1>
+      </div>
+
+      <div class="PartMaterial">
+        <h1>INMP441</h1>
+
+        <a target="_blank"
+          href="https://www.amazon.com/Fidelities-Omnidirectional-Microphones-Capturing-Surround/dp/B0H9X4R48P/ref=sr_1_7?crid=1KC6A30DP8OP9&dib=eyJ2IjoiMSJ9.QE9Zfr54bGqTguwtgUSKCa_IAIT0Uw1AESsnmrk5F3YBISPJNFIoLfytCiPcEo5psRNJqYdg4b1ZlvLJby4QZMbc58QMLGXpFtSszB87yrTtmGnIQe7C_S4_K5uHsIqA1ITVbP3ru-_HYowXDOerdOS4il8pkKszSfJrF224EV8-RKRkjvLTuAEt18I-YNlOwuGlbHGVzUzi2_XQWCUrqwFkB6YRib9ZE5IQjNQ-Rfk.rY8rN977jC6eMWVLXY57Y6Epa954UA5tk5V51RveG8o&dib_tag=se&keywords=inmp441&qid=1796637510&sprefix=inmp4%2Caps%2C431&sr=8-7&th=1">Amazon</a>
+      </div>
+    </div>
 
   </div>
 
-  <div class="Ability">
-    <div class="CanCan't">
-      <h1>What he can do</h1>
-      <h1>What he can't do</h1>
+  <!-- --------------------------------------------------------------------------------------------- -->
+
+  <div class="FakeDesign">
+    <div class="Design">
+      <h1>3D Print for xX_Shadow_Hunter_Xx</h1>
+    </div>
+
+    <div class="PartHeading">
+      <div class="Name">
+        <h1>Parts</h1>
+      </div>
+
+      <div class="PartModel">
+        <h1>3D Model</h1>
+      </div>
+
+      <div class="PartMaterial">
+        <h1>Material</h1>
+      </div>
+
+      <div class="WhatPartDo">
+        <h1>Description & Buying Link</h1>
+      </div>
+    </div>
+
+
+    <div class="Part">
+      <div class="Name">
+        <h1>Whole</h1>
+      </div>
+
+      <div class="PartModel">
+        <iframe title="Final V4" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true"
+          allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport
+          execution-while-not-rendered web-share
+          src="https://sketchfab.com/models/d52a424cbcba4470a6ca8e384295dc77/embed?autostart=1&transparent=1"> </iframe>
+      </div>
+
+      <div class="PartMaterial">
+        <h1>PLA and PETG</h1>
+      </div>
+
+      <div class="WhatPartDo">
+        <h1>This hold all of the electronics and mechanics</h1>
+
+        <h1><a target="_blank" href="">STL Link</a>
+        </h1>
+      </div>
+    </div>
+
+
+    <div class="Part">
+      <div class="Name">
+        <h1>Body</h1>
+      </div>
+
+      <div class="PartModel">
+        <iframe title="Body Thinned - Part 1" frameborder="0" allowfullscreen mozallowfullscreen="true"
+          webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking
+          execution-while-out-of-viewport execution-while-not-rendered web-share
+          src="https://sketchfab.com/models/70db0c4ee66a499885b0b1f4d0d3613a/embed?autostart=1&transparent=1"> </iframe>
+      </div>
+
+      <div class="PartMaterial">
+        <h1>PETG</h1>
+      </div>
+
+      <div class="WhatPartDo">
+        <h1>This hold the brain and all the legs, without this everything fell appart</h1>
+
+        <h1><a target="_blank" href="">STL Link</a>
+        </h1>
+      </div>
+    </div>
+
+    <div class="Part">
+      <div class="Name">
+        <h1>Head</h1>
+      </div>
+
+      <div class="PartModel">
+        <iframe title="Head V3.4" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true"
+          allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport
+          execution-while-not-rendered web-share
+          src="https://sketchfab.com/models/afe850496e524b058eb49e3e1fa7cd94/embed?autostart=1&transparent=1"> </iframe>
+      </div>
+
+      <div class="PartMaterial">
+        <h1>PETG</h1>
+      </div>
+
+      <div class="WhatPartDo">
+        <h1>Designed this part cus I don't have enough space inside, and also this hold the leg</h1>
+
+        <h1><a target="_blank" href="">STL Link</a>
+        </h1>
+      </div>
+    </div>
+
+    <div class="Part">
+      <div class="Name">
+        <h1>Neck</h1>
+      </div>
+
+      <div class="PartModel">
+        <iframe title="Neck V1_2" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true"
+          allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport
+          execution-while-not-rendered web-share
+          src="https://sketchfab.com/models/b753283d878d421f82cd19c8dd55c000/embed?autostart=1&transparent=1"> </iframe>
+      </div>
+
+      <div class="PartMaterial">
+        <h1>PLA</h1>
+      </div>
+
+      <div class="WhatPartDo">
+        <h1>To have is a must, to bolt it is not. Used to secure lower & upper
+          body to prevent leg falling</h1>
+
+        <h1><a target="_blank" href="">STL File</a>
+        </h1>
+      </div>
+    </div>
+
+
+    <!-- Leg  ------------------------------>
+
+    <div class="Part">
+      <div class="Name">
+        <h1>Single Leg</h1>
+      </div>
+
+      <div class="PartModel">
+        <iframe title="Leg V idk" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true"
+          allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport
+          execution-while-not-rendered web-share
+          src="https://sketchfab.com/models/abffb46e8a5e44f4bc89597aa8cf3c20/embed?autostart=1&transparent=1"> </iframe>
+      </div>
+
+      <div class="PartMaterial">
+        <h1>PLA</h1>
+      </div>
+
+      <div class="WhatPartDo">
+        <h1>His main walking tool, without this, what can he do with no walk - A haiku by Asta 2026</h1>
+
+        <h1><a target="_blank" href="">STL Link</a>
+        </h1>
+      </div>
+    </div>
+
+    <div class="Part">
+      <div class="Name">
+        <h1>Calf</h1>
+      </div>
+
+      <div class="PartModel">
+        <iframe title="Calf V2_1" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true"
+          allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport
+          execution-while-not-rendered web-share
+          src="https://sketchfab.com/models/1794d60b464c4becbde2dee401490a02/embed?autostart=1&transparent=1"> </iframe>
+      </div>
+
+      <div class="PartMaterial">
+        <h1>PLA</h1>
+      </div>
+
+      <div class="WhatPartDo">
+        <h1>Made the part a bit rough where it touch the ground, (the top coarse bit is not used tho)</h1>
+
+        <h1>
+          <a target="_blank" href="">STL Link</a>
+        </h1>
+      </div>
+    </div>
+
+    <div class="Part">
+      <div class="Name">
+        <h1>Thigh</h1>
+      </div>
+
+      <div class="PartModel">
+        <iframe title="Thigh V1_4" frameborder="0" allowfullscreen mozallowfullscreen="true"
+          webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking
+          execution-while-out-of-viewport execution-while-not-rendered web-share
+          src="https://sketchfab.com/models/bde3d95f5e234e96b01a761ee97a55c9/embed?autostart=1&transparent=1"> </iframe>
+      </div>
+
+      <div class="PartMaterial">
+        <h1>PLA</h1>
+      </div>
+
+      <div class="WhatPartDo">
+        <h1>To connect calf and shoulder while allowing movements, the capped one attached to servos</h1>
+
+        <h1><a target="_blank" href="">STL Link</a>
+        </h1>
+      </div>
+    </div>
+
+    <div class="Part">
+      <div class="Name">
+        <h1>Shoulder</h1>
+      </div>
+
+      <div class="PartModel">
+        <iframe title="Shoulder V1_4" frameborder="0" allowfullscreen mozallowfullscreen="true"
+          webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking
+          execution-while-out-of-viewport execution-while-not-rendered web-share
+          src="https://sketchfab.com/models/4ef558a87b1441b99f0ff7b1df91420c/embed?autostart=1&transparent=1"> </iframe>
+      </div>
+
+      <div class="PartMaterial">
+        <h1>PLA</h1>
+      </div>
+
+      <div class="WhatPartDo">
+        <h1>Made the part a bit rough where it touch the ground, (the top coarse bit is not used tho)</h1>
+
+        <h1><a target="_blank" href="">STL Link</a>
+        </h1>
+      </div>
+    </div>
+
+    <div class="Part">
+      <div class="Name">
+        <h1>Custom Hex Nut</h1>
+      </div>
+
+      <div class="PartModel">
+        <iframe title="Hex V1_2" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/d0aba41d847a48619439cb9cd1aab270/embed?autostart=1&transparent=1"> </iframe>
+      </div>
+
+      <div class="PartMaterial">
+        <h1>PLA</h1>
+      </div>
+
+      <div class="WhatPartDo">
+        <h1>Made the part a bit rough where it touch the ground, (the top coarse bit is not used tho)</h1>
+
+        <h1><a target="_blank" href="">STL Link</a></h1>
+      </div>
+    </div>
+
+  </div>
+
+
+
+  <div class="Footer">
+    <div class="FirstLayer">
+      <h1>so, you found me huh?</h1>
+    </div>
+
+    <div class="SecondLayer">
+      <h1>so, you found me huh?</h1>
+    </div>
+
+    <div class="ThirdLayer">
+      <h1>so, you found me huh?</h1>
+    </div>
+
+    <div class="InfoLayer">
+      <div class="InfoLayerLeft">
+        <div class="App">
+          <h1>Email</h1>
+          <h1>GitHub</h1>
+          <h1>Instagram</h1>
+        </div>
+
+        <div class="Colon">
+          <h1>:</h1>
+          <h1>:</h1>
+          <h1>:</h1>
+        </div>
+
+        <div class="AppAdress">
+          <h1>aryasatyaardy@gmail.com</h1>
+          <h1>@AstaNerdy</h1>
+          <h1>@asta_does_stuff</h1>
+        </div>
+      </div>
+
+      <div class="InfoLayerRight">
+        <h1>Any project featured in this website belongs to Aryasatya Mahdiya Ardy — Open-source and free to use,
+          modify, and redistribute with attribution required;
+          commercial use is prohibited without prior written permission.</h1>
+      </div>
+    </div>
+
+    <div class="BottomFooter">
+      <h1>Asta's Project</h1>
     </div>
   </div>
-  </div>
-
-
-  <div class="ColorPalette">
-    <div class="Swatch" style="background: #201D1C">
-      <span>#201D1C</span>
-    </div>
-
-    <div class="Swatch" style="background: #EC4624">
-      <span>#EC4624</span>
-    </div>
-
-    <div class="Swatch" style="background: #E2DAC2">
-      <span>#CFC3B6</span>
-    </div>
-
-    <div class="Swatch" style="background: #015D67">
-      <span>#015D67</span>
-    </div>
-  </div>
-
-
-  <script src="Web.js"></script>
 </body>
+
+
 
 </html>

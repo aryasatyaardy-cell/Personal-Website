@@ -1,3 +1,45 @@
+:root {
+  --Black: #292321;
+  --White: #FFF8EF;
+  --BaseNude: #E8D9BE;
+
+  --PrimaryOrange: #E85D35;
+  --SecondaryOrange: #F18A5B;
+
+  --PrimaryYellow: #E9B83F;
+  --SecondaryYellow: #F5D477;
+
+  --PrimaryPink: #E66F91;
+  --SecondaryPink: #F19BB0;
+
+  --PrimaryGreen: #55A879;
+  --SecondaryGreen: #91C69B;
+
+  --PrimaryBlue: #4C9FC1;
+  --SecondaryBlue: #83C2D8;
+}
+
+.DarkMode {
+  --Black: #c5b79b;
+  --White: #c5b79b;
+  --BaseNude: #292321;
+
+  --PrimaryOrange: #A94832;
+  --SecondaryOrange: #C95B3D;
+
+  --PrimaryYellow: #AA8438;
+  --SecondaryYellow: #D0A442;
+
+  --PrimaryPink: #A94F6B;
+  --SecondaryPink: #C96882;
+
+  --PrimaryGreen: #3F7155;
+  --SecondaryGreen: #548E69;
+
+  --PrimaryBlue: #3B7089;
+  --SecondaryBlue: #4D8EAA;
+}
+
 body {
   margin: 0;
   padding: 0;
@@ -163,9 +205,8 @@ body {
   /* Welcome */
 
   .FakeWelcome {
+    padding-top: 3vw;
     padding-bottom: 3vw;
-
-    padding-top: 8vw;
   }
 
   .Welcome {
@@ -175,14 +216,14 @@ body {
     align-items: center;
     justify-content: center;
 
-    padding-top: 3vw;
-    padding-bottom: 3vw;
+    padding-top: 5vw;
+    padding-bottom: 5vw;
 
     gap: 1vw;
 
     margin: 0;
 
-    z-index: -1;
+    z-index: 0;
   }
 
   .Welcome h1,
@@ -203,7 +244,7 @@ body {
 
     transition: 0.1s ease-in-out;
 
-    z-index: -1;
+    z-index: 0;
   }
 
 
@@ -224,8 +265,7 @@ body {
   .Welcome h3:hover {
     background-color: #201D1C;
     color: #ffc567;
-    transform: scale(1.05);
-    transform: rotate(0deg);
+    transform: rotate(0deg) scale(1.05);
   }
 
   /* SubWelcome */
@@ -374,6 +414,8 @@ body {
 
     padding-left: 1.5vw;
     padding-right: 1.5vw;
+
+    align-self: center;
   }
 
   .WhatIsIt {
@@ -393,7 +435,7 @@ body {
     padding-left: 1.5vw;
     padding-right: 1.5vw;
 
-    font-size: 1.7em;
+    font-size: .7em;
   }
 
   .Sensors {
@@ -401,6 +443,7 @@ body {
     flex-direction: column;
 
     align-items: center;
+    justify-content: center;
 
     width: fit-content;
   }
@@ -418,7 +461,7 @@ body {
     flex-direction: center;
     align-items: center;
 
-    width: fit-content;
+    width: 85vw;
 
     margin-left: 1.5vw;
     margin-right: 1.5vw;
@@ -456,8 +499,6 @@ body {
   .SensorVib img,
   .SensorAir img,
   .SensorSound img {
-    align-self: center;
-
     object-fit: cover;
     aspect-ratio: 1/1;
     overflow-y: visible;
@@ -467,32 +508,35 @@ body {
 
     z-index: 0;
 
-    margin-top: 2vw;
-    margin-bottom: 2vw;
+    transition: 0.2s ease-in-out;
+
+    width: 100%;
   }
 
   .SensorTemp img {
-    width: 100%;
     height: 52vw;
+
+    margin-bottom: 1vw;
+    margin-top: 1vw;
   }
 
   .SensorVib img {
-    width: 100%;
     height: 40vw;
 
     margin-bottom: 5vw;
+    margin-top: 2vw;
 
     transform: rotate(90deg);
   }
 
   .SensorAir img {
-    width: 100%;
     height: 32vw;
+    margin-bottom: 2vw;
   }
 
   .SensorSound img {
-    width: 100%;
     height: 60vw;
+    margin-bottom: 2.8vw;
   }
 
   .SensorTemp h2,
@@ -515,5 +559,29 @@ body {
     font-size: .5em;
 
     z-index: 2vw;
+
+    width: fit-content;
+  }
+
+
+  .SensorTemp a,
+  .SensorVib a,
+  .SensorAir a,
+  .SensorSound a {
+    background-color: var(--BaseNude);
+    padding: 0.5vw .8vw;
+    border-radius: 1.5vw;
+    border: 0.3vw solid var(--Black);
+
+    font-weight: lighter;
+
+    color: var(--Black);
+
+    text-decoration: none;
+
+    font-size: 2vw;
+
+    margin-bottom: 1.5vw;
+    transition: 0.2s;
   }
 }

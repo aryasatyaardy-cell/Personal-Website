@@ -1,60 +1,117 @@
+:root {
+  --Black: #292321;
+  --White: #FFF8EF;
+  --BaseNude: #E8D9BE;
+
+  --PrimaryOrange: #E85D35;
+  --SecondaryOrange: #F18A5B;
+
+  --PrimaryYellow: #E9B83F;
+  --SecondaryYellow: #F5D477;
+
+  --PrimaryPink: #E66F91;
+  --SecondaryPink: #F19BB0;
+
+  --PrimaryGreen: #55A879;
+  --SecondaryGreen: #91C69B;
+
+  --PrimaryBlue: #4C9FC1;
+  --SecondaryBlue: #83C2D8;
+}
+
+.DarkMode {
+  --Black: #c5b79b;
+  --White: #c5b79b;
+  --BaseNude: #292321;
+
+  --PrimaryOrange: #A94832;
+  --SecondaryOrange: #C95B3D;
+
+  --PrimaryYellow: #AA8438;
+  --SecondaryYellow: #D0A442;
+
+  --PrimaryPink: #A94F6B;
+  --SecondaryPink: #C96882;
+
+  --PrimaryGreen: #3F7155;
+  --SecondaryGreen: #548E69;
+
+  --PrimaryBlue: #3B7089;
+  --SecondaryBlue: #4D8EAA;
+}
+
+
+/* :root {
+  --Black: #201D1C;
+  --White: #F1E5E9;
+  --BaseNude: #E2DAC2;
+
+  --PrimaryOrange: #FF481F;
+  --SecondaryOrange: #FF7950;
+
+  --PrimaryYellow: #FFD000;
+  --SecondaryYellow: #FFE45C;
+
+  --PrimaryPink: #FF247F;
+  --SecondaryPink: #FF69AD;
+
+  --PrimaryGreen: #00F58A;
+  --SecondaryGreen: #63FFB5;
+
+  --PrimaryBlue: #00BFFF;
+  --SecondaryBlue: #65DCFF;
+} */
+
+::-webkit-scrollbar {
+  background-color: #1c4e3700;
+}
+
+::-webkit-scrollbar-track {
+  margin-block: 1vh;
+  transition: 1s;
+  border-radius: 1vw;
+}
+
+::-webkit-scrollbar-track:hover {
+  border: solid var(--PrimaryOrange);
+}
+
+::-webkit-scrollbar-thumb {
+  border: solid var(--PrimaryOrange);
+  border-radius: 1vw;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--PrimaryOrange);
+  border: solid var(--PrimaryOrange);
+}
+
+
+.hidden {
+  opacity: 0;
+}
+
+.show {
+  opacity: 1;
+}
+
 body {
   margin: 0;
   padding: 0;
-  background-color: #E2DAC2;
-  color: #201D1C;
+  background-color: var(--BaseNude);
+  color: var(--Black);
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.ColorPalette {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  padding: 20px;
-}
 
-.Swatch {
-  width: 120px;
-  height: 120px;
-  border-radius: 8px;
-
-  display: flex;
-  align-items: end;
-  justify-content: center;
-
-  padding-bottom: 10px;
-  box-sizing: border-box;
-
-  border: 1px solid rgba(255, 255, 255, 0.2);
-}
-
-.Swatch span {
-  font-family: 'Space Mono', monospace;
-  font-size: 12px;
-  color: white;
-  background: rgba(0, 0, 0, 0.5);
-  padding: 4px;
-  border-radius: 3px;
-}
-
-#ThemeToggle {
-  background-color: #EC4624;
-  color: #E2DAC2;
-  border: none;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  cursor: pointer;
-  font-size: 18px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
 
 @media (min-width: 901px) {
+
+  /* Body */
+
   body {
-    font-size: 5vw;
-    padding: 2%;
+    font-size: 7vw;
+    padding: 2vw;
 
     font-family: 'Chakra Petch', monospace;
   }
@@ -62,8 +119,16 @@ body {
   /* Header */
 
   .FakeHeader {
-    height: 10vw;
-    z-index: 5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+
+    padding-top: .5vw;
+    padding-bottom: .5vw;
+
+    padding-left: 5vw;
+    padding-right: 5vw;
   }
 
   .Header {
@@ -73,21 +138,25 @@ body {
 
     align-items: center;
 
+    margin-left: 10vw;
+    margin-right: 10vw;
+
+    height: fit-content;
+    width: 95%;
+
     position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
 
-    margin: 2%;
+    z-index: 100;
 
-    border: 0.5vw solid #EC4624;
-    border-radius: 5vw;
+    border: 0.3vw solid var(--PrimaryOrange);
+    border-radius: 3vw;
 
-    background-color: #E2DAC2;
+    background-color: var(--BaseNude);
 
     backdrop-filter: blur(5px);
 
     transition: 0.1s ease-in-out;
+
   }
 
   .Header:hover {
@@ -97,7 +166,10 @@ body {
   .Header h1,
   .Header .HeaderLinks {
     font-family: 'Chakra Petch', monospace;
-    font-size: .5em;
+    font-size: .2em;
+
+    margin-top: .5vw;
+    margin-bottom: .5vw;
   }
 
   .Header .HeaderLinks {
@@ -108,57 +180,90 @@ body {
     justify-content: space-between;
     align-items: center;
 
-    gap: 2vw;
+    gap: 1vw;
   }
 
-  .Header .HeaderLinks a {
-    background-color: #EC4624;
-    padding: 0.5vw 1vw;
+  .Header .HeaderLinks a,
+  .Header .HeaderLinks button {
+    background-color: var(--PrimaryOrange);
+    padding: 0.5vw .8vw;
     border-radius: 3vw;
 
     font-weight: bold;
 
-    color: #E2DAC2;
+    color: var(--BaseNude);
 
     text-decoration: none;
   }
 
   .Header .HeaderLinks button {
-    background-color: #EC4624;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: var(--PrimaryOrange);
     padding: 0.5vw 1vw;
     border-radius: 3vw;
 
-    color: #E2DAC2;
-
-    font-size: .5em;
+    color: var(--BaseNude);
 
     border: none;
     cursor: pointer;
+
+    align-self: center;
+    height: 2.7vw;
+  }
+
+  .Header .HeaderLinks svg {
+    fill: var(--BaseNude);
+  }
+
+  .Header .HeaderLinks svg:last-child {
+    display: none;
+  }
+
+  .DarkMode .Header .HeaderLinks svg:first-child {
+    display: none;
+  }
+
+  .DarkMode .Header .HeaderLinks svg:last-child {
+    display: block;
   }
 
   .Header .HeaderLinks a:hover {
-    background-color: #E2DAC2;
-    color: #EC4624;
+    background-color: var(--BaseNude);
+    color: var(--PrimaryOrange);
   }
 
   .Header h1 {
     margin-left: 2vw;
-    background-color: #E2DAC2;
+    background-color: var(--BaseNude);
     padding: 0.5vw 1vw;
     border-radius: 3vw;
 
-    color: #EC4624;
+    color: var(--PrimaryOrange);
     font-weight: bold;
   }
 
   .Header h1:hover {
-    background-color: #EC4624;
-    color: #E2DAC2;
+    background-color: var(--PrimaryOrange);
+    color: var(--BaseNude);
   }
 
   /* Welcome */
 
   .FakeWelcome {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    height: 100vh;
+
+    margin-top: -5vw;
+
+    padding-top: 3vw;
     padding-bottom: 3vw;
   }
 
@@ -169,12 +274,14 @@ body {
     align-items: center;
     justify-content: center;
 
-    padding-top: 3vw;
-    padding-bottom: 3vw;
+    padding-top: 5vw;
+    padding-bottom: 5vw;
 
-    gap: 1vw;
+    gap: 2vw;
 
     margin: 0;
+
+    z-index: 0;
   }
 
   .Welcome h1,
@@ -187,18 +294,26 @@ body {
     padding: 0.5vw 1vw;
     border-radius: 2vw;
 
-    background-color: #ffc567;
-    border: 0.4vw #201D1C solid;
+    color: var(--Black);
+    background-color: var(--PrimaryYellow);
+    border: 0.4vw var(--Black) solid;
 
-    color: #201D1C;
+    box-shadow: 1vw 1vw 0vw var(--Black);
 
     font-size: 1em;
 
-    transition: 0.1s ease-in-out;
+    z-index: 0;
 
-    z-index: 1;
+    transition: 0.5s ease-in-out;
   }
 
+  .HiddenWelcome {
+    opacity: 0;
+  }
+
+  .WelcomeShown {
+    opacity: 1;
+  }
 
   .Welcome h1 {
     transform: rotate(-1.5deg);
@@ -215,10 +330,10 @@ body {
   .Welcome h1:hover,
   .Welcome h2:hover,
   .Welcome h3:hover {
-    background-color: #201D1C;
-    color: #ffc567;
-    transform: scale(1.05);
-    transform: rotate(0deg);
+    transition: 0.2s;
+    background-color: var(--Black);
+    color: var(--PrimaryYellow);
+    transform: rotate(0deg) scale(1.05);
   }
 
   /* SubWelcome */
@@ -226,8 +341,8 @@ body {
   .SubWelcome {
     margin: 0;
 
-    border-top: 0.1vw solid #201D1C;
-    border-bottom: 0.1vw solid #201D1C;
+    border-top: 0.1vw solid var(--Black);
+    border-bottom: 0.1vw solid var(--Black);
 
     text-align: center;
 
@@ -240,14 +355,15 @@ body {
     margin-left: var(--Padding);
     margin-right: var(--Padding);
     margin-top: 3vw;
+
+    transition: 2sec;
   }
 
   .SubWelcome h1 {
     margin: 0;
-    font-size: .5em;
+    font-size: .3em;
     font-weight: 400;
   }
-
 
   /* Intro */
 
@@ -255,37 +371,1398 @@ body {
     display: flex;
     flex-direction: column;
 
+    scale: 0.8;
+
+    margin-top: 2vw;
+    margin-bottom: -20vw;
+
     width: 100%;
   }
 
   .Intro {
     display: flex;
     flex-direction: column;
+
+    margin-top: 10vw;
+    margin-bottom: 3vw;
+
+    text-align: center;
+  }
+
+  .Intro h1,
+  .Intro h2 {
+    background-color: var(--PrimaryPink);
+    border: 0.4vw solid var(--Black);
+    border-radius: 3vw;
+
+    padding-left: 1.5vw;
+    padding-right: 1.5vw;
+
+    margin-top: 1vw;
+    margin-bottom: 1vw;
+
+    width: max-content;
+
+    transition: 2s ease-in-out;
+  }
+
+  .Intro h1:hover,
+  .Intro h2:hover {
+    background-color: var(--Black);
+    color: var(--PrimaryPink);
+    border: 0.4vw solid var(--PrimaryPink);
+    box-shadow: 1vw 1vw 0vw var(--PrimaryPink);
+
+    transition: 0.2s ease-in-out;
+
+    scale: 1.1;
+  }
+
+  .Intro h1 {
+    font-size: 5vw;
+    transform: rotate(-3deg);
+    z-index: 1;
+    box-shadow: 1vw 1vw 0vw var(--Black);
+
+    margin-left: 5vw;
+
+    align-self: flex-start;
+  }
+
+  .Intro h2 {
+    font-size: 6vw;
+    margin-top: -2vw;
+
+    margin-right: 5vw;
+
+    transform: rotate(.3deg);
+    z-index: 2;
+
+    box-shadow: 1vw 1vw 0vw var(--Black);
+
+    align-self: flex-end;
   }
 
   .IntroImage {
     display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+
+    background-color: var(--White);
+    border: 0.4vw solid var(--Black);
+
+    border-radius: 1vw;
+
+    margin-top: 3vw;
+    margin-left: 20vw;
+    margin-right: 20vw;
+
+    width: fit-content;
+
+    padding: 2vw;
+
+    transform: rotate(-2deg) translateX(10vw);
+    transition: 0.2s ease-in-out;
+
+    margin-bottom: 10vw;
+  }
+
+  .IntroImage:hover {
+    transform: rotate(4deg) translateX(-5vw);
+  }
+
+  .IntroImage img {
+    width: 40vw;
+    height: 50%;
+
+    align-self: center;
+
+    object-fit: cover;
+    aspect-ratio: 1/1;
+    overflow: hidden;
+    border-radius: 1vw;
+  }
+
+  .IntroImage h1 {
+    display: flex;
     align-items: center;
     justify-content: center;
 
-    background-color: #fc7da8;
-    border: 0.1vw solid #201D1C;
-    border-radius: 5vw;
+    font-size: 1vw;
+    font-weight: 200;
 
-    padding: 2vw;
+    margin-left: 1vw;
+
+    height: 3vw;
   }
 
-  .IntroImage img{
-    width: 100%;
-    height: 100%;
-
-    object-fit:cover;
-    aspect-ratio: 1/1;
-    overflow: hidden;
-    border-radius: 4vw;
-  }
-
-  .IntroImage img:hover > .IntroImage {
+  .IntroImage img:hover+.IntroImage {
     scale: 2vw;
+  }
+
+  /* Why i build this */
+
+  .WhyBuildThis {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-top: 17vw;
+  }
+
+  .WhyBuildThis .Question h1 {
+    font-weight: 600;
+    font-size: 3vw;
+
+    padding: .5vw;
+
+    height: fit-content;
+    width: fit-content;
+
+    background-color: var(--PrimaryGreen);
+    border: 0.3vw solid var(--Black);
+    border-radius: 1vw;
+    box-shadow: .3vw .3vw 0vw var(--Black);
+
+    transition: 0.2s;
+  }
+
+  .WhyBuildThis .Question h1:hover {
+    scale: 1.2;
+  }
+
+  .WhyBuildThis .First,
+  .WhyBuildThis .Second,
+  .WhyBuildThis .Third {
+    display: flex;
+    flex-direction: row;
+
+    width: 70%;
+  }
+
+  .WhyBuildThis .First .Answer h1,
+  .WhyBuildThis .Second .Answer h1,
+  .WhyBuildThis .Third .Answer h1 {
+    font-weight: 300;
+    font-size: 2vw;
+
+    padding: .7vw;
+
+    width: 50vw;
+
+    background-color: var(--PrimaryGreen);
+    border: 0.3vw solid var(--Black);
+    border-radius: 1vw;
+    box-shadow: .3vw .3vw 0vw var(--Black);
+
+    transition: 0.2s;
+  }
+
+  .WhyBuildThis .First .Answer h1:hover,
+  .WhyBuildThis .Second .Answer h1:hover,
+  .WhyBuildThis .Third .Answer h1:hover {
+    box-shadow: .5vw .5vw 0vw var(--Black);
+    font-weight: 500;
+    transform: scale(1.2);
+
+    cursor: zoom-in;
+  }
+
+  .WhyBuildThis .First img,
+  .WhyBuildThis .Second img,
+  .WhyBuildThis .Third img {
+    width: 15vw;
+    height: 15vw;
+    object-fit: cover;
+
+    margin-right: 1vw;
+
+    border: 0.3vw solid var(--Black);
+    box-shadow: .3vw .3vw 0vw var(--Black);
+    border-radius: 1vw;
+
+    border-radius: .8 vw;
+
+    transition: 0.2s;
+  }
+
+  .WhyBuildThis .First img:hover,
+  .WhyBuildThis .Second img:hover,
+  .WhyBuildThis .Third img:hover {
+    box-shadow: .5vw .5vw 0vw var(--Black);
+    font-weight: 500;
+
+    cursor: zoom-in;
+
+    width: 30vw;
+    height: 30vw;
+  }
+
+  .Conclusion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    margin: 5vw;
+    padding-left: 5vw;
+    padding-right: 5vw;
+
+    font-weight: 200;
+    font-size: 2vw;
+  }
+
+  /* What is It */
+
+  .FakeSensors {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+    width: fit-content;
+
+    padding-left: 1.5vw;
+    padding-right: 1.5vw;
+
+    margin-top: 1vw;
+
+    scale: 0.8;
+  }
+
+  .WhatIsIt {
+    margin: 0;
+  }
+
+  .WhatIsIt h1 {
+    background-color: var(--PrimaryBlue);
+    border: 0.3vw solid var(--Black);
+    border-radius: 2vw;
+    box-shadow: 1vw 1vw 0vw var(--Black);
+
+    width: max-content;
+
+    margin-bottom: 2vw;
+
+    padding-left: 1.5vw;
+    padding-right: 1.5vw;
+
+    font-size: .7em;
+
+    transition: 0.2s ease-in-out;
+  }
+
+  .WhatIsIt h1:hover {
+    transform: rotate(5deg) translateY(3vw);
+  }
+
+  .Sensors {
+    display: flex;
+    flex-direction: row;
+
+    flex-wrap: wrap;
+
+    align-items: center;
+    justify-content: center;
+  }
+
+  .SensorComponents,
+  .SensorComponentsHyperLink {
+    width: 36vw;
+
+    margin: 0;
+    padding-left: 1vw;
+    padding-right: 1vw;
+  }
+
+  .SensorComponents {
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    justify-content: space-between;
+  }
+
+  .SensorComponentsDesc {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .SensorComponentsHyperLink {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .SensorTemp,
+  .SensorVib,
+  .SensorAir,
+  .SensorSound {
+    background-color: var(--PrimaryBlue);
+    border: 0.4vw solid var(--Black);
+    border-radius: 3vw;
+    box-shadow: 1vw 1vw 0vw var(--Black);
+
+    display: flex;
+
+    flex-direction: column;
+    width: fit-content;
+    height: 95vh;
+
+    margin: 1vw;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 0vw;
+
+    z-index: 10;
+  }
+
+  .SensorTemp h1,
+  .SensorVib h1,
+  .SensorAir h1,
+  .SensorSound h1 {
+    background-color: var(--BaseNude);
+    border: .3vw solid var(--Black);
+    border-radius: 1vw;
+
+    padding-left: 1.5vw;
+    padding-right: 1.5vw;
+
+    margin-left: .5vw;
+    margin-right: .5vw;
+
+    width: max-content;
+
+    font-weight: 500;
+    font-size: 10vw;
+
+    font-size: .3em;
+
+    transition: 0.2s ease-in-out;
+  }
+
+  .SensorTemp img,
+  .SensorVib img,
+  .SensorAir img,
+  .SensorSound img {
+    object-fit: cover;
+    aspect-ratio: 1/1;
+    overflow-y: visible;
+    border-radius: 1vw;
+
+    align-self: center;
+
+    filter: drop-shadow(2vw 2vw var(--Black));
+
+    z-index: 0;
+
+    transition: 0.2s ease-in-out;
+  }
+
+  .DarkMode .SensorTemp img,
+  .DarkMode .SensorVib img,
+  .DarkMode .SensorAir img,
+  .DarkMode .SensorSound img {
+    object-fit: cover;
+    aspect-ratio: 1/1;
+    overflow-y: visible;
+    border-radius: 1vw;
+
+    align-self: center;
+
+    filter: drop-shadow(-.5vw -.5vw var(--Black)) drop-shadow(.5vw .5vw var(--Black)) drop-shadow(-.5vw .5vw var(--Black)) drop-shadow(.5vw -.5vw var(--Black));
+
+    z-index: 0;
+
+    transition: 0.2s ease-in-out;
+  }
+
+  .SensorTemp img {
+    width: 30vw;
+    height: 32vw;
+  }
+
+  .SensorVib img {
+    height: 32vw;
+    transform: rotate(90deg);
+  }
+
+  .SensorAir img {
+    height: 32vw;
+  }
+
+  .SensorSound img {
+    height: 32vw;
+
+  }
+
+  .SensorTemp img:hover,
+  .SensorVib img:hover,
+  .SensorAir img:hover,
+  .SensorSound img:hover {
+    scale: 1.3;
+    cursor: zoom-in;
+
+    z-index: 1000;
+    filter: drop-shadow(0.3vw 0.3vw var(--PrimaryGreen)) drop-shadow(0.3vw -0.3vw var(--PrimaryGreen)) drop-shadow(-0.3vw -0.3vw var(--PrimaryYellow)) drop-shadow(-0.3vw 0.3vw var(--PrimaryYellow));
+  }
+
+  .DarkMode .SensorTemp img:hover,
+  .DarkMode .SensorVib img:hover,
+  .DarkMode .SensorAir img:hover,
+  .DarkMode .SensorSound img:hover {
+    scale: 1.3;
+    cursor: zoom-in;
+
+    z-index: 1000;
+    filter: drop-shadow(0.3vw 0.3vw var(--SecondaryGreen)) drop-shadow(0.3vw -0.3vw var(--SecondaryGreen)) drop-shadow(-0.3vw -0.3vw var(--SecondaryYellow)) drop-shadow(-0.3vw 0.3vw var(--SecondaryYellow));
+  }
+
+  .SensorTemp h2,
+  .SensorVib h2,
+  .SensorAir h2,
+  .SensorSound h2 {
+    background-color: var(--BaseNude);
+    border: 0.3vw solid var(--Black);
+    border-radius: 2vw;
+
+    width: 30vw;
+
+    padding: 1vw;
+
+    font-weight: 500;
+    font-size: 5vw;
+    font-size: .2em;
+
+    z-index: 100;
+
+    transition: 0.2s ease-in-out;
+  }
+
+  .SensorTemp h1:hover,
+  .SensorVib h1:hover,
+  .SensorAir h1:hover,
+  .SensorSound h1:hover,
+  .SensorTemp h2:hover,
+  .SensorVib h2:hover,
+  .SensorAir h2:hover,
+  .SensorSound h2:hover {
+    z-index: 10;
+    scale: 1.1;
+    filter: drop-shadow(0.5vw 0.5vw var(--Black));
+  }
+
+  .SensorTemp a,
+  .SensorVib a,
+  .SensorAir a,
+  .SensorSound a {
+    background-color: var(--BaseNude);
+    padding: 0.5vw .8vw;
+    border-radius: 1.5vw;
+    border: 0.3vw solid var(--Black);
+
+    font-weight: lighter;
+
+    color: var(--Black);
+
+    text-decoration: none;
+
+    font-size: 2vw;
+
+    margin-bottom: 1.5vw;
+    transition: 0.2s;
+  }
+
+  .SensorTemp a:hover,
+  .SensorVib a:hover,
+  .SensorAir a:hover,
+  .SensorSound a:hover {
+    scale: 1.2;
+    background-color: var(--PrimaryOrange);
+    color: var(--BaseNude);
+    font-weight: bold;
+    box-shadow: .3vw .3vw 0vw var(--Black);
+  }
+
+  /* Fake Ability */
+
+  .FakeAbility {
+    padding-left: 1.5vw;
+    padding-right: 1.5vw;
+  }
+
+  .CanCant {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  .Can h1,
+  .Cant h1 {
+    color: var(--Black);
+    background-color: var(--PrimaryPink);
+    border: 0.3vw var(--Black) solid;
+    border-radius: 1vw;
+    box-shadow: .5vw .5vw 0vw var(--Black);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: max-content;
+
+    padding: .5vw;
+
+    font-size: 3vw;
+    transition: 0.2s;
+  }
+
+  .Can h1:hover,
+  .Cant h1:hover {
+    scale: 1.2;
+    box-shadow: .7vw .7vw 0vw var(--Black);
+  }
+
+  .DescCanCant .List h1:hover {
+    scale: 1.2;
+    background-color: var(--SecondaryPink);
+    border-radius: .5vw;
+    box-shadow: .2vw .2vw 0vw var(--Black);
+  }
+
+  .DarkMode .DescCanCant .List h1:hover {
+    scale: 1.2;
+    background-color: var(--SecondaryPink);
+    border-radius: .5vw;
+    color: #292321;
+    box-shadow: .2vw .2vw 0vw var(--Black);
+  }
+
+  .List {
+    color: var(--Black);
+    background-color: var(--SecondaryPink);
+    border: 0.3vw var(--Black) solid;
+    border-radius: 1vw;
+    box-shadow: .5vw .5vw 0vw var(--Black);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    width: 40vw;
+    height: fit-content;
+
+    padding: .5vw;
+    transition: 0.2s;
+  }
+
+  .DescCanCant {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+  }
+
+  .DescCanCant .List h1 {
+    font-size: 2vw;
+    font-weight: 400;
+
+    margin: 0;
+    margin-left: 1.5vw;
+    margin-right: 1.5vw;
+
+    align-self: flex-start;
+    transition: 0.2s;
+  }
+
+  /* What he look like */
+
+  .ThisIs {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: 25vw;
+    margin-bottom: 25vw;
+
+    padding-left: 1.5vw;
+    padding-right: 1.5vw;
+  }
+
+  .ThisIs .ThisIsHeading1,
+  .ThisIs .ThisIsHeading2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    margin-top: 1vw;
+    margin-bottom: 1vw;
+  }
+
+  .ThisIs .ThisIsHeading1 {
+    align-self: flex-start;
+    margin-left: 20vw;
+  }
+
+  .ThisIs .ThisIsHeading2 {
+    align-self: flex-end;
+    margin-right: 13vw;
+  }
+
+  .ThisIs .ThisIsHeading1 h1,
+  .ThisIs .ThisIsHeading1 h2,
+  .ThisIs .ThisIsHeading1 h3,
+  .ThisIs .ThisIsHeading1 h4,
+  .ThisIs .ThisIsHeading1 h5,
+  .ThisIs .ThisIsHeading1 h6,
+  .ThisIs .ThisIsHeading2 h1,
+  .ThisIs .ThisIsHeading2 h2,
+  .ThisIs .ThisIsHeading2 h3,
+  .ThisIs .ThisIsHeading2 h4,
+  .ThisIs .ThisIsHeading2 h5,
+  .ThisIs .ThisIsHeading2 h6 {
+    font-size: 5vw;
+    font-weight: Bold;
+
+    margin: 0;
+    margin-left: 1vw;
+    margin-right: .5vw;
+
+    height: max-content;
+    width: max-content;
+
+    padding: 0.5vw 1vw;
+    border-radius: 1vw;
+
+    color: var(--Black);
+    background-color: var(--PrimaryYellow);
+    border: 0.4vw var(--Black) solid;
+
+    box-shadow: .5vw .5vw 0vw var(--Black);
+
+    transition: 0.2s;
+  }
+
+
+  .ThisIs .ThisIsHeading1 h1 {
+    transform: rotate(-1deg);
+  }
+
+  .ThisIs .ThisIsHeading1 h2 {
+    transform: rotate(2deg);
+  }
+
+  .ThisIs .ThisIsHeading1 h3 {
+    transform: rotate(1deg);
+  }
+
+  .ThisIs .ThisIsHeading2 h1 {
+    transform: rotate(2deg);
+  }
+
+  .ThisIs .ThisIsHeading2 h2 {
+    transform: rotate(-1deg);
+  }
+
+  .ThisIs .ThisIsHeading2 h3 {
+    transform: rotate(3deg);
+  }
+
+  .DarkMode .ThisIs .ThisIsHeading1 h1:hover,
+  .DarkMode .ThisIs .ThisIsHeading1 h3:hover,
+  .DarkMode .ThisIs .ThisIsHeading1 h5:hover,
+  .DarkMode .ThisIs .ThisIsHeading2 h1:hover,
+  .DarkMode .ThisIs .ThisIsHeading2 h3:hover,
+  .DarkMode .ThisIs .ThisIsHeading2 h5:hover {
+    transform: rotate(5deg);
+    scale: 1.2;
+    box-shadow: 1vw 1vw 0vw var(--Black);
+    background-color: var(--SecondaryYellow);
+    color: var(--BaseNude);
+  }
+
+  .DarkMode .ThisIs .ThisIsHeading1 h2:hover,
+  .DarkMode .ThisIs .ThisIsHeading1 h4:hover,
+  .DarkMode .ThisIs .ThisIsHeading1 h6:hover,
+  .DarkMode .ThisIs .ThisIsHeading2 h2:hover,
+  .DarkMode .ThisIs .ThisIsHeading2 h4:hover,
+  .DarkMode .ThisIs .ThisIsHeading2 h6:hover {
+    transform: rotate(-5deg);
+    scale: 1.2;
+    box-shadow: 1vw 1vw 0vw var(--Black);
+    background-color: var(--SecondaryYellow);
+    color: var(--BaseNude);
+  }
+
+  .ThisIs .ThisIsHeading1 h1:hover,
+  .ThisIs .ThisIsHeading1 h3:hover,
+  .ThisIs .ThisIsHeading1 h5:hover,
+  .ThisIs .ThisIsHeading2 h1:hover,
+  .ThisIs .ThisIsHeading2 h3:hover,
+  .ThisIs .ThisIsHeading2 h5:hover {
+    transform: rotate(5deg);
+    scale: 1.2;
+    box-shadow: 1vw 1vw 0vw var(--Black);
+    background-color: var(--SecondaryYellow);
+  }
+
+  .ThisIs .ThisIsHeading1 h2:hover,
+  .ThisIs .ThisIsHeading1 h4:hover,
+  .ThisIs .ThisIsHeading1 h6:hover,
+  .ThisIs .ThisIsHeading2 h2:hover,
+  .ThisIs .ThisIsHeading2 h4:hover,
+  .ThisIs .ThisIsHeading2 h6:hover {
+    transform: rotate(-5deg);
+    scale: 1.2;
+    box-shadow: 1vw 1vw 0vw var(--Black);
+    background-color: var(--SecondaryYellow);
+  }
+
+  .ThisIs .ThisIsModel iframe {
+    color: var(--Black);
+    background-color: var(--PrimaryYellow);
+    border: 0.4vw var(--Black) solid;
+
+    box-shadow: .5vw .5vw 0vw var(--Black);
+
+    padding: 0.5vw 1vw;
+    border-radius: 1vw;
+
+    width: 50vw;
+    height: 50vw;
+
+    margin-top: 4vw;
+  }
+
+  /* Electronic Parts */
+
+  .FakeElectronics {
+    margin-left: 15vw;
+    margin-right: 15vw;
+
+    scale: 0.8;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+
+  .FakeElectronics .ElectronicHeading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+  }
+
+  .FakeElectronics .ElectronicHeading h1,
+  .FakeElectronics .ElectronicHeading .PartModel h1 {
+    color: var(--Black);
+    background-color: var(--PrimaryGreen);
+    border: 0.3vw var(--Black) solid;
+    border-radius: 1vw;
+    box-shadow: .5vw .5vw 0vw var(--Black);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    height: fit-content;
+
+    padding: .5vw;
+
+    margin-left: 1vw;
+    margin-right: 1vw;
+
+    font-size: 2vw;
+    font-weight: 600;
+    transition: 0.2s;
+  }
+
+  .ElectronicTitle h1 {
+    color: var(--Black);
+    background-color: var(--PrimaryGreen);
+    border: 0.3vw var(--Black) solid;
+    border-radius: 1vw;
+    box-shadow: .5vw .5vw 0vw var(--Black);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    height: max-content;
+    width: 90vw;
+
+    padding: .5vw;
+
+    font-size: 3vw;
+    transition: 0.2s;
+  }
+
+  .FakeElectronics .Part .PartMaterial {
+    color: var(--Black);
+    background-color: var(--PrimaryGreen);
+    border: 0.3vw var(--Black) solid;
+    border-radius: 1vw;
+    box-shadow: .5vw .5vw 0vw var(--Black);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+
+    text-align: center;
+
+    height: 20vw;
+    width: 20vw;
+
+    margin-left: 1vw;
+    margin-right: 1vw;
+
+    padding: .5vw;
+
+    font-size: 3vw;
+    text-decoration: none;
+    transition: 0.2s;
+  }
+
+  .FakeElectronics .Part .PartMaterial a {
+    color: var(--Black);
+    background-color: var(--PrimaryGreen);
+    border: 0.3vw var(--Black) solid;
+    border-radius: 1vw;
+    box-shadow: .5vw .5vw 0vw var(--Black);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    width: 18vw;
+
+    padding: .5vw;
+
+
+    font-size: 3vw;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.2s;
+  }
+
+  .FakeElectronics .Part .PartMaterial a:hover {
+
+    background-color: var(--PrimaryOrange);
+    color: var(--BaseNude);
+    scale: 1.2;
+
+    border: 0.3vw var(--Black) solid;
+    border-radius: 1vw;
+    box-shadow: .5vw .5vw 0vw var(--Black);
+
+    border-radius: 2vw;
+
+    height: 10vw;
+  }
+
+  .FakeElectronics .Part {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+  }
+
+  .FakeElectronics .Part .PartModel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    height: 20vw;
+
+    padding: .5vw;
+
+    margin-left: 1vw;
+    margin-right: 1vw;
+
+    color: var(--Black);
+    background-color: var(--PrimaryGreen);
+    border: 0.3vw var(--Black) solid;
+    border-radius: 1vw;
+    box-shadow: .5vw .5vw 0vw var(--Black);
+  }
+
+  .FakeElectronics .Part .PartModel img {
+    width: 20vw;
+    height: 20vw;
+
+    transition: 0.2s;
+  }
+
+  .FakeElectronics .Part .PartModel {
+    transition: 0.2s;
+  }
+
+  .FakeElectronics .Part h1 {
+    color: var(--Black);
+    background-color: var(--PrimaryGreen);
+    border: 0.3vw var(--Black) solid;
+    border-radius: 1vw;
+    box-shadow: .5vw .5vw 0vw var(--Black);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    height: 20vw;
+
+    padding: .5vw;
+
+    margin-left: 1vw;
+    margin-right: 1vw;
+
+    font-size: 2vw;
+    font-weight: 300;
+    transition: 0.2s;
+  }
+
+  .FakeElectronics .Part .Name h1 {
+    font-weight: bold;
+  }
+
+  .FakeElectronics .ElectronicHeading .Name h1 {
+    width: 10vw;
+    transition: 0.2s;
+  }
+
+  .FakeElectronics .ElectronicHeading .PartModel h1 {
+    width: 20vw;
+    transition: 0.2s;
+  }
+
+  .FakeElectronics .ElectronicHeading .PartMaterial h1 {
+    width: 30vw;
+    transition: 0.2s;
+  }
+
+  .FakeElectronics .ElectronicHeading .WhatPartDo h1 {
+    width: 20vw;
+    transition: 0.2s;
+  }
+
+  .FakeElectronics .Part .Name h1 {
+    width: 10vw;
+    transition: 0.2s;
+  }
+
+  .FakeElectronics .Part .PartModel h1 {
+    width: 20vw;
+    transition: 0.2s;
+  }
+
+  .FakeElectronics .Part .PartMaterial h1 {
+    height: fit-content;
+    width: 18vw;
+    transition: 0.2s;
+  }
+
+  .FakeElectronics .Part .WhatPartDo h1 {
+    width: 30vw;
+    transition: 0.2s;
+  }
+
+  .FakeElectronics .ElectronicTitle h1:hover,
+  .FakeElectronics .ElectronicHeading .Name h1:hover,
+  .FakeElectronics .ElectronicHeading .PartModel h1:hover,
+  .FakeElectronics .ElectronicHeading .WhatPartDo h1:hover,
+  .FakeElectronics .ElectronicHeading .PartMaterial h1:hover,
+  .FakeElectronics .Part .Name h1:hover,
+  .FakeElectronics .Part .PartModel:hover,
+  .FakeElectronics .Part .WhatPartDo h1:hover {
+    scale: 1.2;
+    background-color: var(--SecondaryGreen);
+  }
+
+  .FakeElectronics .Part .PartMaterial h1:hover {
+    scale: 1.2;
+    background-color: var(--SecondaryGreen);
+    font-weight: bold;
+  }
+
+  .FakeElectronics .Part .PartModel img:hover {
+    filter: drop-shadow(-1vw 1vw var(--Black));
+    transform: rotate(20deg) translateX(50px) translateY(-100px);
+  }
+
+
+  /* Component */
+
+  .FakeDesign {
+    margin-left: 15vw;
+    margin-right: 15vw;
+
+    margin-top: -30vw;
+    margin-bottom: -30vw;
+
+    scale: 0.8;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+
+  .FakeDesign .PartHeading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+  }
+
+  .FakeDesign .PartHeading h1,
+  .FakeDesign .PartHeading .PartModel h1 {
+    color: var(--Black);
+    background-color: var(--PrimaryYellow);
+    border: 0.3vw var(--Black) solid;
+    border-radius: 1vw;
+    box-shadow: .5vw .5vw 0vw var(--Black);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    height: fit-content;
+
+    padding: .5vw;
+
+    margin-left: 1vw;
+    margin-right: 1vw;
+
+    font-size: 2vw;
+    font-weight: 600;
+    transition: 0.2s;
+  }
+
+  .Design h1 {
+    color: var(--Black);
+    background-color: var(--PrimaryYellow);
+    border: 0.3vw var(--Black) solid;
+    border-radius: 1vw;
+    box-shadow: .5vw .5vw 0vw var(--Black);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    height: max-content;
+    width: 90vw;
+
+    padding: .5vw;
+
+    font-size: 3vw;
+    transition: 0.2s;
+  }
+
+  .FakeDesign .Part {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+  }
+
+  .FakeDesign .Part .PartModel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    height: 20vw;
+
+    padding: .5vw;
+
+    margin-left: 1vw;
+    margin-right: 1vw;
+
+    color: var(--Black);
+    background-color: var(--PrimaryYellow);
+    border: 0.3vw var(--Black) solid;
+    border-radius: 1vw;
+    box-shadow: .5vw .5vw 0vw var(--Black);
+  }
+
+  .FakeDesign .Part .PartModel iframe {
+    width: 20vw;
+    height: 20vw;
+
+    transition: 0.2s;
+  }
+
+  .FakeDesign .Part .Name h1,
+  .FakeDesign .Part .PartModel h1,
+  .FakeDesign .Part .PartMaterial h1,
+  .FakeDesign .Part .WhatPartDo h1 {
+    color: var(--Black);
+    background-color: var(--PrimaryYellow);
+    border: 0.3vw var(--Black) solid;
+    border-radius: 1vw;
+    box-shadow: .5vw .5vw 0vw var(--Black);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    height: 20vw;
+
+    padding: .5vw;
+
+    margin-left: 1vw;
+    margin-right: 1vw;
+
+    font-size: 2vw;
+    font-weight: 300;
+    transition: 0.2s;
+  }
+
+  .FakeDesign .Part .WhatPartDo a {
+    color: var(--Black);
+    text-decoration: none;
+    font-weight: bold;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    height: 8.5vw;
+    width: inherit;
+
+    padding: .5vw;
+
+    font-size: 2vw;
+    font-weight: 300;
+
+    transition: 0.2s;
+  }
+
+  .FakeDesign .Part .WhatPartDo a:hover {
+    font-size: 2vw;
+    font-weight: bold;
+    transition: 0.2s;
+
+    text-decoration: none;
+
+    background-color: var(--PrimaryOrange);
+    color: var(--BaseNude);
+    scale: 1.2;
+
+    border: 0.3vw var(--Black) solid;
+    border-radius: 1vw;
+    box-shadow: .5vw .5vw 0vw var(--Black);
+
+    border-radius: 2vw;
+
+    height: 8.5vw;
+    width: inherit;
+  }
+
+  .FakeDesign .Part .Name h1 {
+    font-weight: bold;
+  }
+
+  .FakeDesign .PartHeading .Name h1 {
+    width: 10vw;
+    transition: 0.2s;
+  }
+
+  .FakeDesign .PartHeading .PartModel h1 {
+    width: 20vw;
+    transition: 0.2s;
+  }
+
+  .FakeDesign .PartHeading .PartMaterial h1 {
+    width: 20vw;
+    transition: 0.2s;
+  }
+
+  .FakeDesign .PartHeading .WhatPartDo h1 {
+    width: 30vw;
+    transition: 0.2s;
+  }
+
+  .FakeDesign .Part .Name h1 {
+    width: 10vw;
+    transition: 0.2s;
+  }
+
+  .FakeDesign .Part .PartModel h1 {
+    width: 20vw;
+    transition: 0.2s;
+  }
+
+  .FakeDesign .Part .PartMaterial h1 {
+    width: 20vw;
+    transition: 0.2s;
+  }
+
+  .FakeDesign .Part .WhatPartDo h1 {
+    height: 8.5vw;
+    width: 30vw;
+    transition: 0.2s;
+  }
+
+  .FakeDesign .Design h1:hover,
+  .FakeDesign .PartHeading .Name h1:hover,
+  .FakeDesign .PartHeading .PartModel h1:hover,
+  .FakeDesign .PartHeading .WhatPartDo h1:hover,
+  .FakeDesign .PartHeading .PartMaterial h1:hover,
+  .FakeDesign .Part .Name h1:hover,
+  .FakeDesign .Part .PartMaterial h1:hover,
+  .FakeDesign .Part .WhatPartDo h1:hover {
+    scale: 1.2;
+    background-color: var(--SecondaryYellow);
+  }
+
+  .FakeDesign .Part .PartModel iframe:hover {
+    scale: 1.2;
+    color: var(--Black);
+    background-color: var(--SecondaryYellow);
+    border: 0.3vw var(--Black) solid;
+    border-radius: 1vw;
+    box-shadow: .5vw .5vw 0vw var(--Black);
+  }
+
+
+
+
+  /* Footer */
+  .Footer {
+    margin-top: 50vw;
+    margin-bottom: -2vw;
+    margin-left: -2vw;
+    margin-right: -2vw;
+    padding: 0;
+  }
+
+  .FirstLayer,
+  .SecondLayer,
+  .ThirdLayer {
+    padding: 0;
+    height: 2vh;
+    background-color: var(--PrimaryBlue);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .FirstLayer {
+    opacity: 20%;
+  }
+
+  .SecondLayer {
+    opacity: 40%;
+  }
+
+  .ThirdLayer {
+    opacity: 60%;
+  }
+
+  .FirstLayer h1,
+  .SecondLayer h1,
+  .ThirdLayer h1 {
+    font-size: 1px;
+    color: var(--PrimaryBlue);
+    opacity: 0%;
+  }
+
+  .InfoLayer {
+    padding-left: 5vw;
+    padding-right: 5vw;
+
+    padding-top: 2vw;
+    height: 10vw;
+    background-color: var(--PrimaryBlue);
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+  }
+
+  .InfoLayerLeft {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .InfoLayerLeft .Colon {
+    margin-left: .5vw;
+    margin-right: .5vw;
+  }
+
+  .InfoLayer .InfoLayerLeft h1 {
+    font-size: 1.2vw;
+    color: var(--BaseNude);
+    font-weight: bold;
+  }
+
+  .InfoLayerRight {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .InfoLayerRight h1 {
+    font-size: 1.2vw;
+    color: var(--BaseNude);
+    font-weight: bold;
+
+    text-align: justify;
+    width: 35vw;
+  }
+
+  .BottomFooter {
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: fit-content;
+    background-color: var(--PrimaryBlue);
+  }
+
+  .BottomFooter h1 {
+    margin: 0;
+    padding: 0;
+
+    font-weight: bolder;
+
+    color: var(--BaseNude);
+    transition: 0.2s;
+  }
+
+  .BottomFooter h1:hover {
+    opacity: 0%;
   }
 }
